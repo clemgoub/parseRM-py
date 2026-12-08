@@ -10,9 +10,10 @@ bases per divergence bin (`-l`), and bases split by age category (`-a`).
 
 This is a legacy port. It reproduces what v5.8.2 does, including the
 behaviours listed [below](#upstream-behaviours-kept-as-is) that look like bugs.
-Nothing is corrected in this version, so that results from the two programs
-can be compared directly. Any correction will go into a separate mode that
-has to be switched on.
+Nothing is corrected on this branch, so that results from the two programs
+can be compared directly. This is version 1.0.0. Version 2, on the
+[`main`](https://github.com/clemgoub/parseRM-py) branch, corrects the
+behaviours listed below and gives different results.
 
 If you use it, please cite the original work:
 Kapusta, Suh & Feschotte (2017) PNAS, [doi:10.1073/pnas.1616702114](https://doi.org/10.1073/pnas.1616702114),
@@ -23,7 +24,7 @@ and link to the original repository.
 `parseRM.pl` stores one hash entry for every masked base. That is slow on
 large genomes, and upstream issues 2 and 3 report the run time and the memory
 use. The port resolves overlaps on intervals instead.
-On a 204 Mb slice of a real `.align` file (97,138 annotations, 485 sequences),
+On a 204 Mb slice of a real `.align` file (67,071 annotation lines, 485 sequences),
 with `-p -l 50,1 -a 10` on the same laptop, `parseRM.pl` took 5 min 36 s and
 `parseRM.py` took 0.7 s. The six output files matched, apart from the
 differences listed in the next section.

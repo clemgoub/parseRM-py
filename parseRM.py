@@ -35,7 +35,7 @@ import re
 import sys
 from collections import defaultdict
 
-VERSION = "5.8.2-py1"
+VERSION = "1.0.0"
 UPSTREAM = "parseRM.pl v5.8.2 (4ureliek/Parsing-RepeatMasker-Outputs @ 4e7bba5)"
 
 
