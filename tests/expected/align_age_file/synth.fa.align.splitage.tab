@@ -4,4 +4,6 @@
 
 #Input_file	nt_masked-minus-double	tot_masked	nt_masked_double	AgeCat	Counts_this_age	nr_Counts_this_age	nr_masked_this_age	%nr_masked_this_age
 
-./synth.fa.align	96987	123581	26594		258	258	96987	100
+./synth.fa.align	96987	123581	26594	ancient	14	14	6998	7.21540000206213
+./synth.fa.align	96987	123581	26594	lineage	27	27	9251	9.53839174322332
+./synth.fa.align	96987	123581	26594	na	217	217	80738	83.2462082547145

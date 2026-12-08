@@ -1,0 +1,40 @@
+#This file gives some summary info about the masking, total, by class and by family
+#(all repeats are detailed in the file ./synth.fa.out.parseRM.all-repeats.tab)
+#Overlap or double corresponds to DNA fragments that are masked by several elements.
+#These amounts need to be subtracted in order to get more accurate TE amount.
+#If a .align file was parsed, these amounts will be much higher than for the associated .out
+#Note that overlaps may not be parsed correctly if names are not formatted consistently (Rname#Rclass/Rfam)
+
+#TOTAL:
+#nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+nd	96987	nd	26594
+
+#BY CLASS
+#class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+Unknown	6288	nd	1458
+RC	3107	nd	715
+LINE	16888	nd	3199
+hAT	2328	nd	255
+SINE	17400	nd	4671
+LTR	10431	nd	2775
+DNA	40545	nd	9350
+
+#BY FAMILY
+#family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+Unknown	6288	nd	1458
+ERV1	3269	nd	859
+MIR	4855	nd	1165
+Helitron	3107	nd	715
+L1-renamed	6998	nd	990
+DNA	7079	nd	763
+hAT-Ac	4316	nd	1985
+hAT-Charlie	2421	nd	132
+hAT	24924	nd	6030
+L2	1937	nd	305
+CR1	2423	nd	343
+Reclassified	2201	nd	787
+Gypsy	4961	nd	1129
+tRNA-derived	7855	nd	2135
+L1	5530	nd	1561
+TcMar-Tc1	4133	nd	695
+Alu	4690	nd	1371

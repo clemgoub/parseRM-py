@@ -7,30 +7,30 @@
 
 #TOTAL:
 #nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
-nd	55154	nd	16558
+nd	59139	nd	18158
 
 #BY CLASS
 #class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
-DNA	16386	nd	4592
-SINE	4310	nd	1440
-LINE	17536	nd	4059
-RC	3419	nd	1509
-LTR	4229	nd	853
-Unknown	5345	nd	859
 hAT	3929	nd	426
+LINE	19112	nd	4556
+DNA	17403	nd	4810
+RC	3902	nd	1815
+SINE	5157	nd	1440
+Unknown	5407	nd	921
+LTR	4229	nd	853
 
 #BY FAMILY
 #family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
-Helitron	3419	nd	1509
-hAT	8778	nd	2509
-MIR	1264	nd	310
-hAT-Charlie	739	nd	0
-TcMar-Tc1	4041	nd	2083
-CR1	2780	nd	707
-L1	11594	nd	2151
-Unknown	5345	nd	859
+Helitron	3902	nd	1815
 Gypsy	2367	nd	566
 ERV1	1862	nd	287
-L2	3162	nd	1201
+Unknown	5407	nd	921
+CR1	3239	nd	707
+Alu	3893	nd	1130
+L1	12635	nd	2572
+MIR	1264	nd	310
+TcMar-Tc1	4041	nd	2083
+hAT-Charlie	739	nd	0
+L2	3238	nd	1277
+hAT	9795	nd	2727
 DNA	6757	nd	426
-Alu	3046	nd	1130

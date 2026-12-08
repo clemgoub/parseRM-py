@@ -12,25 +12,28 @@ nd	95573	nd	25311
 #BY CLASS
 #class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
 LINE	16888	nd	3199
-LTR	8963	nd	1988
-Unknown	21095	nd	5414
-SINE	9599	nd	2536
-hAT	2328	nd	255
 RC	3107	nd	715
+Unknown	13240	nd	3279
+hAT	2328	nd	255
 DNA	33593	nd	7252
+LTR	8963	nd	1988
+SINE	17454	nd	4671
 
 #BY FAMILY
 #family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
-MIR	4909	nd	1165
-L1	12528	nd	2551
-hAT-Charlie	2421	nd	68
 L2	1937	nd	305
-Helitron	3107	nd	715
-ERV1	4002	nd	859
 Alu	4690	nd	1371
-CR1	2423	nd	343
-Unknown	21095	nd	5414
-hAT	22288	nd	6079
-TcMar-Tc1	4133	nd	695
 DNA	7079	nd	665
+hAT-Ac	3899	nd	1568
+MIR	4909	nd	1165
+CR1	2423	nd	343
+tRNA-derived	7855	nd	2135
 Gypsy	4961	nd	1129
+Unknown	13240	nd	3279
+L1-renamed	6998	nd	990
+hAT	18389	nd	4511
+hAT-Charlie	2421	nd	68
+ERV1	4002	nd	859
+TcMar-Tc1	4133	nd	695
+Helitron	3107	nd	715
+L1	5530	nd	1561

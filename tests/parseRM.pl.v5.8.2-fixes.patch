@@ -1,0 +1,252 @@
+--- parseRM.pl	2026-12-08 09:45:14
++++ parseRM_fixed.pl	2026-12-08 10:25:28
+@@ -11,7 +11,7 @@
+ use Bio::SeqIO;
+ #use Data::Dumper;
+ 
+-my $VERSION = "5.8.2";
++my $VERSION = "5.8.2+fixes";
+ my $CHANGELOG;
+ set_chlog();
+ sub set_chlog {
+@@ -148,6 +148,7 @@
+ 
+ #----- Prep --age stuff if relevant
+ my $AGE = ();
++my $TE = ();
+ prep_age() if ($AA);
+ 
+ #----- Prep --land stuff if relevant
+@@ -159,7 +160,7 @@
+ my $SRATES = ();
+ load_val($MY,"rates") if ($MY);
+ #Deal with $TES if relevant
+-my $TE = load_TE_info($TES) if ($TES);
++load_TE_info($TES,1) if ($TES);
+ 
+ #----- Now parse all the RM files
+ print STDERR " --- Now parsing RM output(s)\n" if ($V);
+@@ -188,6 +189,11 @@
+ my ($RCLASS,$RFAM,$RCLASSFAM);
+ my ($SKIPPED,$PREVSKIP);
+ my ($FNAME,$FANAME,$ALLREP);
++my $FHALL;
++if ($AA && $DIR) {
++	open $FHALL, ">", $IN.".splitage_all.tab" or confess "\nERROR (main): could not open to write $IN.splitage_all.tab $!\n";
++	prep_age_out_headers($FHALL);
++}
+ FILE: foreach my $file (@FILES) {
+ 	chomp $file;
+ 	next FILE unless ($file); #ls is weird sometimes, blank values??
+@@ -231,16 +237,14 @@
+ 		print_parsed_allrep();
+ 	}	
+ 	if ($AA) {
+-		my $fall = $IN.".splitage_all.tab" if ($DIR);
+-		open my $fhall, ">", $fall or confess "\nERROR (main): could not open to write $fall $!\n" if ($DIR);
+-		print_age($fhall);
+-		close $fhall if ($DIR); 
++		print_age($FHALL);
+ 	}	
+ 	print_landscape() if ($LAND);
+ 	#clean up all the hashes now - empty for each file
+ 	clean_up_hashes();
+ 	print STDERR "          .. done\n" if ($V);
+ }
++close $FHALL if ($FHALL);
+ #----- Done - log & exit
+ print_log("2") if ($V);
+ exit;
+@@ -327,7 +331,7 @@
+ 			$IFCLASS{$RNAME} = 1;
+ 		}	
+ 	#check the %div:	
+-	} elsif (substr($l,0,6) eq "Kimura" && $PREVSKIP eq "no") {	
++	} elsif (substr($$l,0,6) eq "Kimura" && $PREVSKIP eq "no") {	
+ 		# (NB: missing for many - seems to be simple repeats...??)
+ 		my ($whatever,$Kimdiv) = split("=",$$l);
+ 		$Kimdiv =~ s/\s//g;
+@@ -369,9 +373,9 @@
+ 		#Now store lowest %div(or My) per position as well as the associated repeat info
+ 		for (my $n = $GST; $n <=$GEN; $n++) {
+ 			$TOT->{'tot'}++;
+-			$DOUBLE{$n}++ if ($LOWDIV{$n});
+-			$TOT->{'double'}++ if ($LOWDIV{$n});
+-			if (! $LOWDIV{$n} || ($LOWDIV{$n} && $LOWDIV{$n} > $DIV)) {
++			$DOUBLE{$n}++ if (defined $LOWDIV{$n});
++			$TOT->{'double'}++ if (defined $LOWDIV{$n});
++			if (! defined $LOWDIV{$n} || $LOWDIV{$n} > $DIV) {
+ 				$LOWDIV{$n} = $DIV;
+ 				$ID{$n}{$DIV}{'f'}=$RFULLID;
+ 				$ID{$n}{$DIV}{'r'}=$RID;
+@@ -395,7 +399,7 @@
+ 				($RCLASS,$RFAM) = ($TE->{$lcname}[1],$TE->{$lcname}[2]);
+ 				parse_all_parse(\$n,\$lowest) if ($P);			
+ 				my $type = "na";
+-				$type = parse_all_age(\$n,\$lowest) if ($AA);
++				$type = ${parse_all_age(\$n,\$lowest)} if ($AA);
+ 				parse_all_land(\$type,\$lowest) if ($LAND);
+ 			}			
+ 			$nbscaff++;
+@@ -441,7 +445,7 @@
+ 			load_val_hash(\$data,\$name);
+ 		} else {
+ 			$SRATES->{$name}=$data if ($type eq "rates");
+-			$GENLEN->{$name}=$data if ($type eq "len");
++			$GENLEN->{'*'}=$data if ($type eq "len");
+ 		}
+ 	}
+ 	return 1;
+@@ -491,7 +495,7 @@
+ 		return "y" if ($$l !~ /\w/ || substr($$l,0,1) =~ /\s/ || substr($$l,0,2) eq "C ");
+ 		return "y" if (substr($$l,0,6) eq "Matrix" || substr($$l,0,11) eq "Transitions" || substr($$l,0,8) eq "Gap_init");	
+ 	} else {	
+-		return "y" if (($$l =~ /position|[sS]core|Gname/) || ($$l !~ /\w/));
++		return "y" unless ($$l =~ /^\s*[0-9]/);
+ 	}
+ 	return "n";
+ }
+@@ -590,8 +594,8 @@
+ sub get_tot_length {
+ 	my @list;	
+ 	if (! $DIR) {
+-		my $fa = $IN;
+-		$fa = $1 if ($IN =~ /(.*)\.out/ || $IN =~ /(.*)\.align/);
++		my $fa = filename($IN);
++		$fa = $1 if ($fa =~ /(.*)\.out/ || $fa =~ /(.*)\.align/);
+ 		$fa = $fa.".fa" unless ($fa =~ /.fa(sta|$)/);
+ 		@list = `find $PATH/$fa`;
+ 		if (! $list[0]) {
+@@ -612,10 +616,11 @@
+ 		print STDERR "           obtaining total length\n" if ($V);
+ 		my $len = 0;
+ 		if ($NREM) {
+-			$len = `cat $fa | grep -v ">" | awk '{ total += length(\$0) }; END { print total }'`;
++			$len = `cat $fa | grep -v ">" | tr -d 'nN' | awk '{ total += length(\$0) }; END { print total }'`;
+ 		} else {
+-			$len = `cat $fa | grep -v ">" | sed 's/n\|N//g' | awk '{ total += length(\$0) }; END { print total }'`;
++			$len = `cat $fa | grep -v ">" | awk '{ total += length(\$0) }; END { print total }'`;
+ 		}
++		$len =~ s/\s//g;
+ 		chomp $len;
+ 		$GENLEN->{filename($fa)} = $len;
+ 		print STDERR "           => ".$GENLEN->{filename($fa)}." nt\n" if ($V);
+@@ -771,6 +776,7 @@
+ 	$FANAME = $1 if ($FNAME =~ /(.*)\.out/ || $FNAME =~ /(.*)\.align/);
+ 	$FANAME = $FANAME.".fa" unless ($FANAME =~ /.fa(sta|$)/);
+ 	
++	$GENLEN->{$FANAME} = $GENLEN->{'*'} if (! $GENLEN->{$FANAME} && $GENLEN->{'*'});
+ 	$GENLEN->{$FANAME} = "nd" unless ($GENLEN->{$FANAME});
+ 	my $pertotnr = "nd";
+ 	$TOT->{'nr'} = $TOT->{'tot'} - $TOT->{'double'};
+@@ -813,7 +819,7 @@
+ 	print $fh "#Rname\tRclass\tRfam\tRlen\tFRG_NB_all";
+ #	print $fh "\tFRG_NB_StartToEnd";
+ 	print $fh "\tFRG_NB_Reconstructed_repeats";
+-	print $fh "\tLEN_MASKED_NR\tAVG_%DIV\tMED_%DIV\tAVG_%DEL\tMED_%DEL\tAVG_%INS\tMED_%INS\tAVG_LEN_MASKED\t%_GENOME\n\n";
++	print $fh "\tLEN_MASKED_NR\tAVG_%DIV\tMED_%DIV\tAVG_%DEL\tMED_%DEL\tAVG_%INS\tMED_%INS\tFRACTION_OF_MASKED_NR\t%_GENOME\n\n";
+ 	foreach my $name (keys %{$MASKED->{'pn'}}) {
+ 		my $lc = lc($name);
+ 		my $rlen = "nd";
+@@ -822,7 +828,7 @@
+ 		my $len = $MASKED->{'pn'}{$name}{'nr'};
+ 		my $avglen = $len / $TOT->{'nr'};
+ 		my $perlen = "nd";
+-		$perlen = $len / $GENLEN->{$FANAME} if ($GENLEN->{$FANAME} ne "nd");
++		$perlen = $len / $GENLEN->{$FANAME} * 100 if ($GENLEN->{$FANAME} ne "nd");
+ 		print $fh "$name\t$TE->{$lc}[1]\t$TE->{$lc}[2]\t$rlen\t$COUNTS->{'pn'}{$name}{'tot'}";
+ #		print $fh "\tnd";
+ 		print $fh "\t$COUNTS->{'pn'}{$name}{'nr'}\t$len\t$$diva\t$$divm\t$$dela\t$$delm\t$$insa\t$$insm\t$avglen\t$perlen\n";
+@@ -876,18 +882,14 @@
+ sub parse_all_land {
+ 	my $type = shift;
+ 	my $div = shift;
+-	unless ($$div > $MAX) {
+-		FINDBIN: for (my $j = $BIN; $j <= $MAX; $j+=$BIN) {
+-			my $coord = $j-$BIN; 
+-			if ($$div >= $coord && $$div < $j) {
+-				$LANDSCAPE->{"Rname"}{"$RNAME\t$RCLASS\t$RFAM"}{$coord}++; #since it's per position here, simple increment
+-				$LANDSCAPE->{"Rclass"}{$RCLASS}{$coord}++; 
+-				$LANDSCAPE->{"Rfam"}{"$RCLASS\t$RFAM"}{$coord}++; 
+-				$LANDSCAPE->{"Rage"}{$type}{$coord}++ if ($AA && $TEAGE);
+-				last FINDBIN;
+-			}
+-		}	
+-	}	
++	my $nb = int($MAX/$BIN - 1e-9) + 1; #number of bins below $MAX
++	my $coord = int($$div/$BIN + 1e-9);
++	$coord = $nb-1 if ($coord >= $nb);
++	$coord = $nb if ($$div >= $MAX); #overflow bin
++	$LANDSCAPE->{"Rname"}{"$RNAME\t$RCLASS\t$RFAM"}{$coord}++; #since it's per position here, simple increment
++	$LANDSCAPE->{"Rclass"}{$RCLASS}{$coord}++; 
++	$LANDSCAPE->{"Rfam"}{"$RCLASS\t$RFAM"}{$coord}++; 
++	$LANDSCAPE->{"Rage"}{$$type}{$coord}++ if ($AA && $TEAGE);
+ 	return 1;
+ }
+ 
+@@ -901,7 +903,8 @@
+ 		prep_landscape_out($n,$type,$fh);			
+ 		foreach my $key (keys %{$LANDSCAPE->{$type}}) {
+ 			print $fh "$key";
+-			for (my $K=0; $K<$MAX; $K+=$BIN) {
++			my $nb = int($MAX/$BIN - 1e-9) + 1;
++			for (my $K=0; $K<=$nb; $K++) {
+ 				if ($LANDSCAPE->{$type}{$key}{$K}) {
+ 					print $fh "\t$LANDSCAPE->{$type}{$key}{$K}";
+ 				} else {
+@@ -933,10 +936,15 @@
+ 	
+ 	#Now print
+ 	print $fh "$header";
+-	for (my $i = 0; $i < $MAX; $i+=$BIN) {
+-		my $i2 = $i+$BIN;
+-		print $fh "\t\[$i;$i2\[";
++	my $nb = int($MAX/$BIN - 1e-9) + 1;
++	for (my $i = 0; $i < $nb; $i++) {
++		my $i1 = sprintf("%.10g",$i*$BIN);
++		my $i2 = sprintf("%.10g",($i+1)*$BIN);
++		$i2 = $MAX+0 if ($i2 > $MAX);
++		print $fh "\t\[$i1;$i2\[";
+ 	}
++	my $m = $MAX+0;
++	print $fh "\t\[$m;inf\[";
+ 	print $fh "\n\n";
+ 	return 1;
+ }
+@@ -959,13 +967,18 @@
+ #----------------------------------------------------------------------------
+ sub load_TE_info {
+ 	my $in = shift;
++	my $edit = shift; #set for -e: change class and family only, keep the lineage from -a
+ 	open(my $fh, "<", $in) or confess "\nERROR (sub get_TEs_infos): could not open to read $in $!\n"; 
+ 	LINE: while(defined(my $l = <$fh>)) {
+ 		chomp $l;
+ 		next LINE if ($l !~ /\w/);
+ 		my @TEs = split(/\t/, $l); 
+ 		my $lcRname = lc($TEs[0]);
+-		$TE->{$lcRname} = \@TEs;
++		if ($edit && $TE->{$lcRname}) {
++			($TE->{$lcRname}[1],$TE->{$lcRname}[2]) = ($TEs[1],$TEs[2]);
++		} else {
++			$TE->{$lcRname} = \@TEs;
++		}
+ 	}	
+ 	close ($fh);
+ 	return 1;
+@@ -977,7 +990,7 @@
+ 	my $type = "na";
+ 	if ($TEAGE) { #then it was a file, so use $rname
+ 		my $lcRname = lc($RNAME);
+-		$type = $AGE->{$lcRname}[3];
++		$type = $TE->{$lcRname}[3] if ($TE->{$lcRname} && defined $TE->{$lcRname}[3]);
+ 	} else {
+ 		my $name = $FNAME;
+ 		$name = filename($IN) if ($DIR); #several files, but one value
+@@ -1022,7 +1035,6 @@
+ 	#Prep outputs if directory	
+ 	open my $fh, ">", $out or confess "\nERROR (sub print_age): could not open to write $out $!\n";
+ 	prep_age_out_headers($fh);
+-	prep_age_out_headers($fhall) if ($DIR);
+ 
+ 	foreach my $type (keys %{$MASKED->{'a'}}) {
+ 		$TOT->{'nr'} = $TOT->{'tot'} - $TOT->{'double'};

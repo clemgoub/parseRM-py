@@ -1,0 +1,59 @@
+#This file gives some summary info about the masking, total, by class and by family
+#(all repeats are detailed in the file ./synth.fa.align.parseRM.all-repeats.tab)
+#Overlap or double corresponds to DNA fragments that are masked by several elements.
+#These amounts need to be subtracted in order to get more accurate TE amount.
+#If a .align file was parsed, these amounts will be much higher than for the associated .out
+#Note that overlaps may not be parsed correctly if names are not formatted consistently (Rname#Rclass/Rfam)
+
+#TOTAL:
+#nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+nd	130072	nd	48012
+
+#BY CLASS
+#class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+LINE	14546	nd	3174
+SINE	16490	nd	5149
+Unknown	5521	nd	1619
+Satellite	5447	nd	1581
+nonTE	5008	nd	466
+telomeric	2878	nd	747
+tRNA	6089	nd	1544
+LTR	9391	nd	3901
+rRNA	3524	nd	1202
+snRNA	5977	nd	1732
+Simple_repeat	5510	nd	1225
+RC	2142	nd	745
+hAT	2328	nd	446
+DNA	36710	nd	10681
+ARTEFACT	3580	nd	1542
+Low_complexity	4931	nd	2242
+
+#BY FAMILY
+#family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+hAT-Charlie	2364	nd	132
+snRNA	5977	nd	1732
+Satellite	1963	nd	466
+telomeric	2878	nd	747
+Reclassified	1999	nd	1204
+tRNA-derived	7546	nd	2135
+L2	1079	nd	208
+hAT-Ac	3296	nd	1571
+Helitron	2142	nd	745
+Low_complexity	4931	nd	2242
+ARTEFACT	3580	nd	1542
+ERV1	2761	nd	1435
+Unknown	5521	nd	1619
+L1	4299	nd	1569
+rRNA	3524	nd	1202
+nonTE	5008	nd	466
+tRNA	6089	nd	1544
+CR1	2423	nd	343
+TcMar-Tc1	4018	nd	1178
+DNA	6496	nd	968
+hAT	22864	nd	7278
+Alu	4148	nd	1364
+Simple_repeat	5510	nd	1225
+Gypsy	4631	nd	1262
+MIR	4796	nd	1650
+centromeric	3484	nd	1115
+L1-renamed	6745	nd	1054

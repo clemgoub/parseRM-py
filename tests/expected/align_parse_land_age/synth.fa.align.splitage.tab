@@ -4,5 +4,5 @@
 
 #Input_file	nt_masked-minus-double	tot_masked	nt_masked_double	AgeCat	Counts_this_age	nr_Counts_this_age	nr_masked_this_age	%nr_masked_this_age
 
-./synth.fa.align	95573	120884	25311	A	106	106	35988	37.6549862408839
-./synth.fa.align	95573	120884	25311	LS	144	144	59585	62.3450137591161
+./synth.fa.align	95573	120884	25311	LS	142	142	58931	61.6607200778463
+./synth.fa.align	95573	120884	25311	A	108	108	36642	38.3392799221537

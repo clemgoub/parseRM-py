@@ -150,6 +150,10 @@ def main():
         fh.write('L1_SYN\tLINE\tL1-edited\tancient\n')
         fh.write('UNK1_SYN\tDNA\thAT\tlineage\n')
         fh.write('(CA)n\tLTR\tReclassified\tlineage\n')
+    with open(os.path.join(DATA, 'edit.tsv'), 'w') as fh:
+        fh.write('L1_SYN\tLINE\tL1-renamed\n')
+        fh.write('HAT1_SYN\tDNA\thAT-Ac\n')
+        fh.write('NOCLASS_SYN\tSINE\ttRNA-derived\n')
 
 
 if __name__ == '__main__':

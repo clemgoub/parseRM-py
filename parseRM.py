@@ -1,27 +1,19 @@
 #!/usr/bin/env python3
 """
-parseRM.py - Python port of parseRM.pl v5.8.2 by Aurelie Kapusta.
+parseRM.py - Python port of parseRM.pl v5.8.2 by Aurelie Kapusta, with fixes.
 
 Original: https://github.com/4ureliek/Parsing-RepeatMasker-Outputs
           (commit 4e7bba5, MIT license)
 Cite:     Kapusta, Suh & Feschotte (2017) PNAS, doi:10.1073/pnas.1616702114
 
-This is the "legacy" port. It reproduces the output of parseRM.pl v5.8.2,
-including the behaviours listed under "Upstream behaviours kept as is" in
-the README. Nothing is corrected here.
+Version 2 corrects 13 defects of parseRM.pl v5.8.2 (see the README). The
+most visible one: the Kimura divergence of .align files is now used, as the
+original intended. Version 1, which reproduces v5.8.2 as it is, lives on the
+branch legacy-5.8.2.
 
 The original stores one hash entry per masked base. This port resolves
 overlaps on intervals instead, which gives the same numbers in a fraction of
 the time and memory.
-
-Differences from the original, all documented in the README:
-  - rows are printed in sorted order (Perl prints them in random hash order)
-  - AVG_* columns are exact means; Perl's running sum drifts in the last
-    two or three significant digits
-  - -e/--edit is refused (it crashes upstream)
-  - the Rage landscape file is not written (its row labels are memory
-    addresses upstream)
-  - <lib>.lengths is read if present but never written
 
 Python 3.6+, standard library only.
 """
@@ -35,7 +27,7 @@ import re
 import sys
 from collections import defaultdict
 
-VERSION = "5.8.2-py1"
+VERSION = "2.0.0"
 UPSTREAM = "parseRM.pl v5.8.2 (4ureliek/Parsing-RepeatMasker-Outputs @ 4e7bba5)"
 
 
@@ -138,7 +130,6 @@ class ParseRM:
             self.BIN = pnum(parts[1]) if len(parts) > 1 else 0.0
             if self.BIN <= 0:
                 die("\n ERROR: --land needs <max>,<bin> with bin > 0\n\n")
-        self._bin_cache = {}
 
     def log(self, msg):
         if self.V:
@@ -157,7 +148,7 @@ class ParseRM:
                     d = f[1] if len(f) > 1 else ''
                     self._store_val(kind, name, d)
         else:
-            self._store_val(kind, filename(o.inp), data)
+            self._store_val(kind, '*' if kind == 'len' else filename(o.inp), data)
 
     def _store_val(self, kind, name, d):
         if kind == 'div':
@@ -168,14 +159,24 @@ class ParseRM:
         elif kind == 'len':
             self.GENLEN[name] = d
 
-    def load_TE_info(self, path):
+    def load_TE_info(self, path, edit=False):
+        """Load Rname, Rclass, Rfam[, Lineage]. With edit, an entry that -a
+        already loaded keeps its lineage and only changes class and family."""
         with open(path, 'r', encoding='latin-1') as fh:
             for l in fh:
                 l = l.rstrip('\n')
                 if not re.search(r'\w', l, re.A):
                     continue
                 cols = psplit('\t', l)
-                self.TE[plc(cols[0])] = cols
+                lc = plc(cols[0])
+                if edit and lc in self.TE:
+                    te = self.TE[lc]
+                    while len(te) < 3:
+                        te.append('')
+                    te[1] = cols[1] if len(cols) > 1 else ''
+                    te[2] = cols[2] if len(cols) > 2 else ''
+                else:
+                    self.TE[lc] = cols
 
     def prep_parse(self):
         o = self.o
@@ -194,8 +195,8 @@ class ParseRM:
         o = self.o
         IN = o.inp
         if not o.dir:
-            fa = IN
-            m = re.match(r'(.*)\.out', IN, re.S) or re.search(r'(.*)\.align', IN, re.S)
+            fa = filename(IN)
+            m = re.match(r'(.*)\.out', fa, re.S) or re.match(r'(.*)\.align', fa, re.S)
             if m:
                 fa = m.group(1)
             if not re.search(r'.fa(sta|$)', fa):
@@ -214,14 +215,15 @@ class ParseRM:
                 if fh.read(1) != b'>':
                     continue
             self.log("        -> %s" % fa)
-            # Upstream counts every character on lines without '>'. Ns are never
-            # removed, with or without --nrem.
+            # Every character on lines without '>' counts; -n leaves out n and N.
             total = 0
             with open(fa, 'rb', buffering=1 << 22) as fh:
                 for raw in fh:
                     if b'>' in raw:
                         continue
                     total += len(raw) - (1 if raw.endswith(b'\n') else 0)
+                    if o.nrem:
+                        total -= raw.count(b'N') + raw.count(b'n')
             self.GENLEN[filename(fa)] = total
             self.log("           => %d nt" % total)
 
@@ -241,7 +243,7 @@ class ParseRM:
                         continue
                     self.LIBLEN[plc(psplit('#', f[0])[0])] = f[1]
             return
-        # Upstream would also write <lib>.lengths here. This port does not.
+        # parseRM.pl also writes <lib>.lengths here. This port does not.
         sid, ln = None, 0
         with open(lib, 'r', encoding='latin-1') as fh:
             for l in fh:
@@ -315,15 +317,20 @@ class ParseRM:
         skipped = 0
         with open(F, 'rb', buffering=1 << 22) as fh:
             if is_align:
+                last_kept = False
                 for raw in fh:
-                    # Upstream lets through any line that starts with a word
-                    # character, but only lines starting with a digit are used.
-                    # "Kimura (with divCpGMod)" lines are read and then ignored:
-                    # the test at parseRM.pl line 330 takes substr() of a
-                    # reference, so it never matches.
                     b0 = raw[0]
+                    if b0 == 75:
+                        # "Kimura (with divCpGMod) = 12.34" replaces the %div of
+                        # the header line above it, unless that line was filtered.
+                        if last_kept and raw.startswith(b'Kimura'):
+                            p = raw.split(b'=')
+                            if len(p) > 1:
+                                big[-1][0] = b''.join(p[1].split()).decode('latin-1')
+                        continue
                     if b0 < 48 or b0 > 57:
                         continue
+                    last_kept = False
                     f = raw.split()
                     f = [x.decode('latin-1') for x in f[:10]]
                     f += [''] * (10 - len(f))
@@ -344,14 +351,13 @@ class ParseRM:
                     rclass, rfam = self.get_Rclass_Rfam(rname, classfam)
                     if do_skip and self.get_skip(rname, rclass, rfam):
                         continue
-                    big.append((div, dele, ins, gname, gst, gen, strand, rname))
+                    big.append([div, dele, ins, gname, gst, gen, strand, rname])
+                    last_kept = True
             else:
-                hdr = re.compile(rb'position|[sS]core|Gname')
-                word = re.compile(rb'\w', re.A)
                 for raw in fh:
                     if raw.endswith(b'\n'):
                         raw = raw[:-1]
-                    if hdr.search(raw) or not word.search(raw):
+                    if not raw.lstrip()[:1].isdigit():
                         continue
                     f = [x.decode('latin-1') for x in raw.split()[:15]]
                     f += [''] * (15 - len(f))
@@ -370,9 +376,7 @@ class ParseRM:
                     rclass, rfam = self.get_Rclass_Rfam(rname, classfam)
                     if do_skip and self.get_skip(rname, rclass, rfam):
                         continue
-                    if not f[0][:1].isdigit():
-                        continue
-                    big.append((div, dele, ins, gname, gst, gen, block, rname))
+                    big.append([div, dele, ins, gname, gst, gen, block, rname])
         if skipped:
             self.log("          WARN: %d lines skipped because they had no block info" % skipped)
         return big, is_align
@@ -384,28 +388,23 @@ class ParseRM:
         Resolve overlaps among the annotations of one run of lines that share
         a sequence name.
 
-        run: list of (start, end, divnum, truthy, idx), in file order.
+        run: list of (start, end, divnum, idx), in file order.
 
-        Upstream rule, per base: annotations are visited in file order, and an
-        annotation takes the base when the base is free or when its value is
-        strictly lower than the current one. A stored value that Perl treats
-        as false (numeric 0, which only arises with -k or -m) counts as free:
-        the next annotation takes the base whatever its value, and no overlap
-        is recorded.
+        For each base the annotation with the lowest value wins, and the
+        first one in the file wins a tie. won[idx] receives the number of
+        bases an annotation wins, wondbl[idx] those of them that another
+        annotation also covers.
         """
         ev = []
-        all_true = True
-        for j, (s, e, d, t, _i) in enumerate(run):
+        for j, (s, e, _d, _i) in enumerate(run):
             if e < s:
                 continue
             ev.append((s, 1, j))
             ev.append((e + 1, 0, j))
-            if not t:
-                all_true = False
         if not ev:
             return
         ev.sort()
-        active = []            # fast path: sorted (div, j); general path: sorted j
+        active = []            # sorted (div, j); active[0] holds the winner
         prev = None
         k, n = 0, len(ev)
         t_tot = t_dbl = 0
@@ -414,26 +413,12 @@ class ParseRM:
             if active and pos > prev:
                 length = pos - prev
                 depth = len(active)
-                if all_true:
-                    w = active[0][1]
-                    dbl = depth - 1
-                else:
-                    w = -1
-                    lowd = 0.0
-                    lowt = False
-                    dbl = 0
-                    for j in active:
-                        r = run[j]
-                        if lowt:
-                            dbl += 1
-                        if not lowt or lowd > r[2]:
-                            w, lowd, lowt = j, r[2], r[3]
-                i = run[w][4]
+                i = run[active[0][1]][3]
                 won[i] += length
                 t_tot += depth * length
-                if dbl:
+                if depth > 1:
                     wondbl[i] += length
-                    t_dbl += dbl * length
+                    t_dbl += (depth - 1) * length
                 if firstpos is not None:
                     fp = lexmin_pos(prev, pos - 1)
                     cur = firstpos[i]
@@ -441,7 +426,7 @@ class ParseRM:
                         firstpos[i] = fp
             while k < n and ev[k][0] == pos:
                 _, typ, j = ev[k]
-                key = (run[j][2], j) if all_true else j
+                key = (run[j][2], j)
                 if typ:
                     bisect.insort(active, key)
                 else:
@@ -452,32 +437,24 @@ class ParseRM:
         tot[1] += t_dbl
 
     # ----------------------------------------------------------- landscape
-    def find_bin(self, div):
-        """Bin label for a value, with the same float loop as upstream."""
-        c = self._bin_cache
-        if div in c:
-            return c[div]
-        res = None
-        if not div > self.MAX:
-            j = self.BIN
-            while j <= self.MAX:
-                coord = j - self.BIN
-                if coord <= div < j:
-                    res = pstr(coord)
-                    break
-                j += self.BIN
-        c[div] = res
-        return res
+    def n_bins(self):
+        """Number of bins below MAX; the last one is cut at MAX if needed."""
+        return int(self.MAX / self.BIN - 1e-9) + 1
 
-    def bin_keys(self):
-        """Column keys and header labels, as the upstream print loops make them."""
-        keys, labels = [], []
-        K = 0
-        while K < self.MAX:
-            keys.append(pstr(K))
-            labels.append('[%s;%s[' % (pstr(K), pstr(K + self.BIN)))
-            K = K + self.BIN
-        return keys, labels
+    def find_bin(self, div):
+        """Bin index of a value. Index n_bins() collects values >= MAX."""
+        if div >= self.MAX:
+            return self.n_bins()
+        return min(int(div / self.BIN + 1e-9), self.n_bins() - 1)
+
+    def bin_labels(self):
+        nb = self.n_bins()
+        labels = []
+        for i in range(nb):
+            hi = min((i + 1) * self.BIN, self.MAX)
+            labels.append('[%s;%s[' % ('%.10g' % (i * self.BIN), '%.10g' % hi))
+        labels.append('[%s;inf[' % pstr(self.MAX))
+        return labels
 
     # ----------------------------------------------------------- one file
     def process_file(self, F):
@@ -520,8 +497,7 @@ class ParseRM:
             j = i
             run = []
             while j < nb and big[j][3] == g:
-                v = vals[j]
-                run.append((int(pnum(big[j][4])), int(pnum(big[j][5])), pnum(v), ptrue(v), j))
+                run.append((int(pnum(big[j][4])), int(pnum(big[j][5])), pnum(vals[j]), j))
                 runidx[j] = nrun
                 j += 1
             self.sweep(run, won, wondbl, firstpos, tot)
@@ -541,9 +517,7 @@ class ParseRM:
         frag_nr = defaultdict(set)      # Rname -> RFULLID
         frag_tot = defaultdict(set)     # Rname -> RID
         per_name = defaultdict(list)    # Rname -> [(div, del, ins, won)]
-        land = {'Rname': defaultdict(lambda: defaultdict(int)),
-                'Rclass': defaultdict(lambda: defaultdict(int)),
-                'Rfam': defaultdict(lambda: defaultdict(int))}
+        land = {t: defaultdict(lambda: defaultdict(int)) for t in ('Rname', 'Rclass', 'Rfam', 'Rage')}
         age_first_f = {}                # RFULLID -> ((run, firstpos), type)
         age_first_r = {}
         if o.age and not self.TEAGE:
@@ -576,7 +550,7 @@ class ParseRM:
                 per_name[rname].append((low, dele, ins, w))
             if o.age:
                 if self.TEAGE:
-                    typ = ''        # upstream looks the lineage up in an empty table
+                    typ = te[3] if len(te) > 3 else 'na'    # lineage column of the -a file
                 else:
                     typ = 'na'
                     if lown <= amin:
@@ -595,10 +569,11 @@ class ParseRM:
                         tab[key] = (order, typ)
             if o.land:
                 b = self.find_bin(lown)
-                if b is not None:
-                    land['Rname']["%s\t%s\t%s" % (rname, rclass, rfam)][b] += w
-                    land['Rclass'][rclass][b] += w
-                    land['Rfam']["%s\t%s" % (rclass, rfam)][b] += w
+                land['Rname']["%s\t%s\t%s" % (rname, rclass, rfam)][b] += w
+                land['Rclass'][rclass][b] += w
+                land['Rfam']["%s\t%s" % (rclass, rfam)][b] += w
+                if o.age and self.TEAGE:
+                    land['Rage'][typ][b] += w
 
         self.log("        ..printing parsed data..")
         if o.parse:
@@ -628,6 +603,8 @@ class ParseRM:
         if not re.search(r'.fa(sta|$)', self.FANAME):
             self.FANAME += '.fa'
         g = self.GENLEN.get(self.FANAME)
+        if (g is None or not ptrue(g)) and ptrue(self.GENLEN.get('*', '')):
+            g = self.GENLEN[self.FANAME] = self.GENLEN['*']     # -g <length>
         if g is None or not ptrue(g):
             g = self.GENLEN[self.FANAME] = 'nd'
         gl = None if g == 'nd' else pnum(g)
@@ -680,7 +657,7 @@ class ParseRM:
         with open(allrep, 'w', encoding='latin-1') as fh:
             fh.write("#Rname\tRclass\tRfam\tRlen\tFRG_NB_all")
             fh.write("\tFRG_NB_Reconstructed_repeats")
-            fh.write("\tLEN_MASKED_NR\tAVG_%DIV\tMED_%DIV\tAVG_%DEL\tMED_%DEL\tAVG_%INS\tMED_%INS\tAVG_LEN_MASKED\t%_GENOME\n\n")
+            fh.write("\tLEN_MASKED_NR\tAVG_%DIV\tMED_%DIV\tAVG_%DEL\tMED_%DEL\tAVG_%INS\tMED_%INS\tFRACTION_OF_MASKED_NR\t%_GENOME\n\n")
             for name in sorted(m_pn):
                 lc = plc(name)
                 rlen = self.LIBLEN.get(lc, 'nd')
@@ -691,43 +668,45 @@ class ParseRM:
                     cols.append('nd' if is_align else self._median(items, c))
                 ln = m_pn[name][0]
                 avglen = pstr(ln / TOT['nr'])
-                perlen = 'nd' if gl is None else pstr(ln / gl)
+                perlen = 'nd' if gl is None else pstr(ln / gl * 100)
                 te = self.TE[lc]
                 fh.write("%s\t%s\t%s\t%s\t%d\t%d\t%d\t%s\t%s\t%s\n" % (
                     name, te[1], te[2], pstr(rlen), len(frag_tot[name]), len(frag_nr[name]),
                     ln, "\t".join(cols), avglen, perlen))
         self.log("          -> %s" % allrep)
 
+    @staticmethod
+    def age_header(fh):
+        fh.write("#nr_masked = amount of masked nt to consider\n")
+        fh.write("#tot_masked = total amount of masked nt, including redundant maskins / overlaps\n")
+        fh.write("#double_masked = total amount of nt that were masked by at least 2 repeats = redundant masking / overlaps\n\n")
+        fh.write("#Input_file\tnt_masked-minus-double\ttot_masked\tnt_masked_double\tAgeCat")
+        fh.write("\tCounts_this_age\tnr_Counts_this_age\tnr_masked_this_age\t%nr_masked_this_age\n\n")
+
     def print_age(self, F, TOT, m_a, c_nr, c_tot):
-        o = self.o
         out = F + ".splitage.tab"
         self.log("          -> %s" % out)
-        handles = [open(out, 'w', encoding='latin-1')]
-        if o.dir:
-            # Upstream reopens this file for every input, so it ends up holding
-            # the last input only.
-            handles.append(open(o.inp + ".splitage_all.tab", 'w', encoding='latin-1'))
-        for fh in handles:
-            fh.write("#nr_masked = amount of masked nt to consider\n")
-            fh.write("#tot_masked = total amount of masked nt, including redundant maskins / overlaps\n")
-            fh.write("#double_masked = total amount of nt that were masked by at least 2 repeats = redundant masking / overlaps\n\n")
-            fh.write("#Input_file\tnt_masked-minus-double\ttot_masked\tnt_masked_double\tAgeCat")
-            fh.write("\tCounts_this_age\tnr_Counts_this_age\tnr_masked_this_age\t%nr_masked_this_age\n\n")
-            for typ in sorted(m_a):
-                nr = m_a[typ][0]
-                fh.write("%s\t%d\t%d\t%d\t%s\t%s\t%s\t%d\t%s\n" % (
-                    F, TOT['nr'], TOT['tot'], TOT['double'], typ,
-                    c_tot[typ] or 'na', c_nr[typ] or 'na', nr, pstr(nr / TOT['nr'] * 100)))
-            fh.close()
+        rows = []
+        for typ in sorted(m_a):
+            nr = m_a[typ][0]
+            rows.append("%s\t%d\t%d\t%d\t%s\t%s\t%s\t%d\t%s\n" % (
+                F, TOT['nr'], TOT['tot'], TOT['double'], typ,
+                c_tot[typ] or 'na', c_nr[typ] or 'na', nr, pstr(nr / TOT['nr'] * 100)))
+        with open(out, 'w', encoding='latin-1') as fh:
+            self.age_header(fh)
+            fh.writelines(rows)
+        if self.fhall is not None:      # -d: one table for all inputs
+            self.fhall.writelines(rows)
 
     def print_landscape(self, F, land):
         n = "My" if self.o.my else "Div"
         unit = "Million years" if self.o.my else "% of divergence"
-        keys, labels = self.bin_keys()
+        labels = self.bin_labels()
         heads = {'Rname': "\t\t\t%s bins:\nRname\tRclass\tRfam" % unit,
                  'Rfam': "\t\t%s bins:\nRclass\tRfam" % unit,
-                 'Rclass': "\t%s bins:\nRclass" % unit}
-        for typ in ('Rclass', 'Rfam', 'Rname'):
+                 'Rclass': "\t%s bins:\nRclass" % unit,
+                 'Rage': "\t%s bins:\nLineage" % unit}
+        for typ in ('Rclass', 'Rfam', 'Rname', 'Rage'):
             tab = land[typ]
             if not tab:
                 continue
@@ -739,7 +718,7 @@ class ParseRM:
                 fh.write("\n\n")
                 for key in sorted(tab):
                     row = tab[key]
-                    fh.write(key + "".join("\t%d" % row.get(k, 0) for k in keys) + "\n")
+                    fh.write(key + "".join("\t%d" % row.get(k, 0) for k in range(len(labels))) + "\n")
             self.log("          -> %s" % out)
 
     # ------------------------------------------------------------------ run
@@ -756,9 +735,6 @@ class ParseRM:
         if o.age:
             if self.TEAGE:
                 self.log("\n --- Loading age info from %s" % o.age)
-                sys.stderr.write(
-                    " WARN: --age with a file: as in parseRM.pl v5.8.2, the class and family columns\n"
-                    "       are applied but the lineage column is not, so AgeCat is left empty.\n")
                 self.load_TE_info(o.age)
             else:
                 self.log("\n --- Loading age value (%s)" % o.age)
@@ -766,6 +742,12 @@ class ParseRM:
         if o.my:
             self.log(" --- Loading substitution rates info (%s)" % o.my)
             self.load_val(o.my, 'rates')
+        if o.edit:
+            self.load_TE_info(o.edit, edit=True)
+        self.fhall = None
+        if o.age and o.dir:
+            self.fhall = open(IN + ".splitage_all.tab", 'w', encoding='latin-1')
+            self.age_header(self.fhall)
         self.log(" --- Now parsing RM output(s)")
         for f in files:
             if not f:
@@ -779,6 +761,8 @@ class ParseRM:
                 self.log("        ..skipped, not .out or .align?")
                 continue
             self.process_file(F)
+        if self.fhall is not None:
+            self.fhall.close()
         self.log(" --- Script done")
 
 
@@ -796,13 +780,13 @@ USAGE = """
    python3 parseRM.py -i <genome.(out|align)>
             [-p] [-f] [-n] [-g <X>] [-r <repeat_library.fa>]
             [-a <file.txt> OR <X,X>] [-m <file.txt> OR <X>] [-l <max,bin>]
-            [-d] [-k] [-s <type>] [-w <type,name>] [-c] [-v] [-h]
+            [-d] [-k] [-s <type>] [-e <file>] [-w <type,name>] [-c] [-v] [-h]
 
    Options have the meaning they have in parseRM.pl (see its -h, or the README
    of this repository). Output files are written next to the input, with the
    names the original uses:
      -p  <in>.parseRM.summary.tab, <in>.parseRM.all-repeats.tab
-     -l  <in>.landscape.(Div|My).(Rname|Rfam|Rclass).tab
+     -l  <in>.landscape.(Div|My).(Rname|Rfam|Rclass|Rage).tab
      -a  <in>.splitage.tab
 
    Typical:
@@ -845,11 +829,6 @@ def main(argv=None):
     for val in (o.glen, o.age, o.my):
         if val and not os.path.exists(val) and not re.search(r'[0-9\.,]+', val):
             die("\n %s does not exist as a file but also not numerical?\n\n" % val)
-    if o.edit:
-        die("\n -e/--edit is not available: parseRM.pl v5.8.2 stops with\n"
-            " 'Can't use string (\"1\") as a HASH ref' (line 478) whenever it is set.\n"
-            " To change the class or family of some repeats the way upstream allows,\n"
-            " pass the same table through -a <file> (see README).\n\n")
     if o.dir and o.inp.endswith('/'):
         o.inp = o.inp[:-1]
 

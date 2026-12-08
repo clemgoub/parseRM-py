@@ -4,5 +4,7 @@
 
 #Input_file	nt_masked-minus-double	tot_masked	nt_masked_double	AgeCat	Counts_this_age	nr_Counts_this_age	nr_masked_this_age	%nr_masked_this_age
 
-multi/spB.out	59283	71712	12429	LS	93	92	39247	66.2027900072533
-multi/spB.out	59283	71712	12429	A	44	41	15907	26.8323128046826
+multi/spA.align	76898	94719	17821	LS	96	96	46188	60.0639808577596
+multi/spA.align	76898	94719	17821	A	79	79	30710	39.9360191422404
+multi/spB.out	59139	77297	18158	A	46	43	16006	27.06505013612
+multi/spB.out	59139	77297	18158	LS	96	95	43133	72.93494986388

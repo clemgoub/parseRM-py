@@ -11,28 +11,28 @@ nd	96987	nd	26594
 
 #BY CLASS
 #class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+LTR	10529	nd	2873
+DNA	40447	nd	9252
+hAT	2328	nd	255
+RC	3107	nd	715
 LINE	16888	nd	3199
-LTR	10431	nd	2775
 Unknown	14143	nd	3593
 SINE	9545	nd	2536
-RC	3107	nd	715
-hAT	2328	nd	255
-DNA	40545	nd	9350
 
 #BY FAMILY
 #family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
 Helitron	3107	nd	715
-Gypsy	4961	nd	1129
-MIR	4855	nd	1165
-TcMar-Tc1	4133	nd	695
-DNA	7079	nd	763
-CR1	2423	nd	343
-hAT-Charlie	2421	nd	132
 L2	1937	nd	305
-L1-edited	6998	nd	990
-Reclassified	2201	nd	787
-hAT	29240	nd	8015
-Alu	4690	nd	1371
+Reclassified	2299	nd	885
+MIR	4855	nd	1165
 L1	5530	nd	1561
+Alu	4690	nd	1371
+DNA	6981	nd	665
+Gypsy	4961	nd	1129
+hAT	29240	nd	8015
+L1-edited	6998	nd	990
+hAT-Charlie	2421	nd	132
 Unknown	14143	nd	3593
+CR1	2423	nd	343
 ERV1	3269	nd	859
+TcMar-Tc1	4133	nd	695

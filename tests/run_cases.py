@@ -3,7 +3,7 @@
 Run every case in cases.py.
 
   run_cases.py expected <path/to/parseRM.pl>
-      Run the original Perl script and store its outputs in tests/expected/.
+      Run the patched Perl script and store its outputs in tests/expected/.
       Needs perl. BioPerl is not needed (tests/stub stands in for Bio::SeqIO).
 
   run_cases.py check
@@ -12,8 +12,10 @@ Run every case in cases.py.
   run_cases.py live <path/to/parseRM.pl>
       Run both and compare directly, without touching tests/expected/.
 
-Output files produced under --age with a file are compared without the
-landscape Rage table, which parseRM.py does not write (see README).
+The reference is parseRM.pl v5.8.2 with tests/parseRM.pl.v5.8.2-fixes.patch
+applied, which makes the same 13 corrections as parseRM.py:
+
+  patch -o parseRM_fixed.pl /path/to/parseRM.pl tests/parseRM.pl.v5.8.2-fixes.patch
 """
 import os
 import shutil
@@ -51,7 +53,7 @@ def run(case, cmd, dest):
         os.makedirs(dest)
         for root, _dirs, fnames in os.walk(work):
             for fn in fnames:
-                if fn.endswith('.tab') and '.landscape.Div.Rage.' not in fn and '.landscape.My.Rage.' not in fn:
+                if fn.endswith('.tab'):
                     rel = os.path.relpath(os.path.join(root, fn), work).replace(os.sep, '__')
                     shutil.copy(os.path.join(root, fn), os.path.join(dest, rel))
     finally:
