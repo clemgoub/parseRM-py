@@ -1,0 +1,55 @@
+#This file gives some summary info about the masking, total, by class and by family
+#(all repeats are detailed in the file multi/spB.out.parseRM.all-repeats.tab)
+#Overlap or double corresponds to DNA fragments that are masked by several elements.
+#These amounts need to be subtracted in order to get more accurate TE amount.
+#If a .align file was parsed, these amounts will be much higher than for the associated .out
+#Note that overlaps may not be parsed correctly if names are not formatted consistently (Rname#Rclass/Rfam)
+
+#TOTAL:
+#nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+90000	74828	83.1422222222222	34275
+
+#BY CLASS
+#class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+tRNA	3284	3.64888888888889	805
+Simple_repeat	3608	4.00888888888889	582
+telomeric	2475	2.75	756
+LINE	15601	17.3344444444444	4741
+Unknown	5322	5.91333333333333	1279
+SINE	3843	4.27	1840
+DNA	16002	17.78	7541
+RC	3102	3.44666666666667	1509
+rRNA	2776	3.08444444444444	466
+nonTE	833	0.925555555555555	432
+Low_complexity	2800	3.11111111111111	667
+LTR	3876	4.30666666666667	1594
+snRNA	1629	1.81	995
+hAT	3909	4.34333333333333	1216
+ARTEFACT	952	1.05777777777778	0
+Satellite	4816	5.35111111111111	695
+
+#BY FAMILY
+#family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+telomeric	2475	2.75	756
+L1	10465	11.6277777777778	2848
+tRNA	3284	3.64888888888889	805
+rRNA	2776	3.08444444444444	466
+Helitron	3102	3.44666666666667	1509
+DNA	6737	7.48555555555556	1719
+snRNA	1629	1.81	995
+ERV1	1862	2.06888888888889	458
+hAT-Charlie	572	0.635555555555556	0
+centromeric	2836	3.15111111111111	570
+Gypsy	2014	2.23777777777778	1136
+L2	2380	2.64444444444444	1186
+hAT	8561	9.51222222222222	4556
+TcMar-Tc1	4041	4.49	2482
+Simple_repeat	3608	4.00888888888889	582
+Unknown	5322	5.91333333333333	1279
+MIR	1190	1.32222222222222	465
+Alu	2653	2.94777777777778	1375
+nonTE	833	0.925555555555555	432
+Low_complexity	2800	3.11111111111111	667
+ARTEFACT	952	1.05777777777778	0
+Satellite	1980	2.2	125
+CR1	2756	3.06222222222222	707

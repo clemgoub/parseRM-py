@@ -1,0 +1,8 @@
+#nr_masked = amount of masked nt to consider
+#tot_masked = total amount of masked nt, including redundant maskins / overlaps
+#double_masked = total amount of nt that were masked by at least 2 repeats = redundant masking / overlaps
+
+#Input_file	nt_masked-minus-double	tot_masked	nt_masked_double	AgeCat	Counts_this_age	nr_Counts_this_age	nr_masked_this_age	%nr_masked_this_age
+
+multi/spB.out	59283	71712	12429	LS	93	92	39247	66.2027900072533
+multi/spB.out	59283	71712	12429	A	44	41	15907	26.8323128046826

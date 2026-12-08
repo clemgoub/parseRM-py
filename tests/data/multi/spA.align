@@ -1,0 +1,3542 @@
+1757 13.33 10.95 1.48 seq1 118 976 (59024) HELI_SYN#RC/Helitron 1 859 (5) m_b1s001i0 1
+
+  seq1                 118 ACGTACGTACGTACGTACGT 137
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.30
+CpG sites = 29, Kimura (unadjusted) = 16.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2588 0.00 0.12 2.89 seq1 1290 2027 (57973) C L2_SYN#LINE/L2 (6) 738 1 m_b1s001i1 2
+
+  seq1                1290 ACGTACGTACGTACGTACGT 1309
+                              i    v     -    
+C L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.26
+CpG sites = 20, Kimura (unadjusted) = 0.66
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2990 12.50 10.35 3.40 seq1 1385 1416 (58584) C GENE_SYN#nonTE (31) 32 1 m_b1s001i2 3
+
+  seq1                1385 ACGTACGTACGTACGTACGT 1404
+                              i    v     -    
+C GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.82
+CpG sites = 4, Kimura (unadjusted) = 13.22
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7152 12.50 8.75 0.02 seq1 1589 2486 (57514) MIR_SYN#SINE/MIR 1 898 (28) m_b1s001i3 4
+
+  seq1                1589 ACGTACGTACGTACGTACGT 1608
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.20
+CpG sites = 4, Kimura (unadjusted) = 13.60
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4529 5.00 5.44 8.33 seq1 2385 3095 (56905) HAT1_SYN#DNA/hAT 1 711 (42) m_b1s001i4 5
+
+  seq1                2385 ACGTACGTACGTACGTACGT 2404
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.35
+CpG sites = 14, Kimura (unadjusted) = 6.75
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3909 5.00 5.44 8.33 seq1 2385 3095 (56905) L2_SYN#LINE/L2 1 711 (38) m_b1s001i5 6
+
+  seq1                2385 ACGTACGTACGTACGTACGT 2404
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.35
+CpG sites = 28, Kimura (unadjusted) = 6.75
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8181 23.97 2.29 7.52 seq1 3488 4223 (55777) + MIR_SYN#SINE/MIR 1 736 (26) m_b1s001i6 7
+
+  seq1                3488 ACGTACGTACGTACGTACGT 3507
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 24.91
+CpG sites = 19, Kimura (unadjusted) = 25.31
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8085 5.42 5.57 4.53 seq1 4224 4958 (55042) HAT1_SYN#DNA/hAT 1 735 (0) m_b1s001i7 8
+
+  seq1                4224 ACGTACGTACGTACGTACGT 4243
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.56
+CpG sites = 27, Kimura (unadjusted) = 6.96
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2631 12.50 0.97 3.22 seq1 5220 5777 (54223) + NOCLASS_SYN 1 558 (33) m_b1s001i8 9
+
+  seq1                5220 ACGTACGTACGTACGTACGT 5239
+                              i    v     -    
+  NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.09
+CpG sites = 9, Kimura (unadjusted) = 14.49
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6572 5.00 5.16 8.48 seq1 5849 6529 (53471) TWICE_SYN#LINE/L1 1 681 (14) m_b1s001i9 10
+
+  seq1                5849 ACGTACGTACGTACGTACGT 5868
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.58
+CpG sites = 18, Kimura (unadjusted) = 6.98
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3207 19.53 0.23 3.27 seq1 6922 7820 (52180) DOT_SYN#DNA.hAT 1 899 (33) m_b1s001i10 11
+
+  seq1                6922 ACGTACGTACGTACGTACGT 6941
+                              i    v     -    
+  DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 20.88
+CpG sites = 19, Kimura (unadjusted) = 21.28
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3690 5.00 0.61 2.67 seq1 7992 8174 (51826) HELI_SYN#RC/Helitron 1 183 (0) m_b1s001i11 12
+
+  seq1                7992 ACGTACGTACGTACGTACGT 8011
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.20
+CpG sites = 21, Kimura (unadjusted) = 6.60
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4931 41.55 0.32 2.90 seq1 8020 8727 (51273) C CASE_SYN#DNA/hAT (20) 708 1 m_b1s001i12 13
+
+  seq1                8020 ACGTACGTACGTACGTACGT 8039
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.30
+CpG sites = 12, Kimura (unadjusted) = 45.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8130 12.50 6.79 0.76 seq1 8557 9185 (50815) CASE_SYN#DNA/hAT 1 629 (13) m_b1s001i13 14
+
+  seq1                8557 ACGTACGTACGTACGTACGT 8576
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.31
+CpG sites = 24, Kimura (unadjusted) = 16.71
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2733 6.10 3.25 8.61 seq1 9186 9569 (50431) UNK1_SYN#Unknown 1 384 (10) m_b1s001i14 15
+
+  seq1                9186 ACGTACGTACGTACGTACGT 9205
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.86
+CpG sites = 9, Kimura (unadjusted) = 7.26
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2735 54.29 7.98 2.22 seq1 9390 9726 (50274) C CASE_SYN#DNA/hAT (23) 337 1 m_b1s001i15 16
+
+  seq1                9390 ACGTACGTACGTACGTACGT 9409
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 58.81
+CpG sites = 25, Kimura (unadjusted) = 59.21
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3767 10.00 10.56 8.22 seq1 9727 9863 (50137) C L1_SYN_5end#LINE/L1 (6) 137 1 m_b1s001i16 17
+
+  seq1                9727 ACGTACGTACGTACGTACGT 9746
+                              i    v     -    
+C L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.54
+CpG sites = 8, Kimura (unadjusted) = 13.94
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3691 3.99 2.82 8.10 seq1 9760 10228 (49772) C U6_SYN#snRNA (9) 469 1 m_b1s001i17 18
+
+  seq1                9760 ACGTACGTACGTACGTACGT 9779
+                              i    v     -    
+C U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.32
+CpG sites = 8, Kimura (unadjusted) = 5.72
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6142 5.00 6.81 5.63 seq1 10297 10777 (49223) C CASE_SYN#DNA/hAT (49) 481 1 m_b1s001i18 19
+
+  seq1               10297 ACGTACGTACGTACGTACGT 10316
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.37
+CpG sites = 1, Kimura (unadjusted) = 5.77
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4944 10.39 8.87 2.20 seq1 11114 11693 (48307) NOCLASS_SYN 1 580 (37) m_b1s001i19 20
+
+  seq1               11114 ACGTACGTACGTACGTACGT 11133
+                              i    v     -    
+  NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.04
+CpG sites = 23, Kimura (unadjusted) = 12.44
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8180 0.00 10.74 0.48 seq1 11130 11945 (48055) TWICE_SYN#DNA/hAT 1 816 (34) m_b1s001i20 21
+
+  seq1               11130 ACGTACGTACGTACGTACGT 11149
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.56
+CpG sites = 12, Kimura (unadjusted) = 0.96
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8169 12.50 9.59 6.06 seq1 11916 11972 (48028) GYPSY_SYN#LTR/Gypsy 1 57 (24) m_b1s001i21 22
+
+  seq1               11916 ACGTACGTACGTACGTACGT 11935
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.58
+CpG sites = 12, Kimura (unadjusted) = 14.98
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8498 5.00 9.35 5.20 seq1 12332 12714 (47286) + MIR_SYN#SINE/MIR 1 383 (23) m_b1s001i22 23
+
+  seq1               12332 ACGTACGTACGTACGTACGT 12351
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.67
+CpG sites = 11, Kimura (unadjusted) = 7.07
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1084 0.00 6.10 2.76 seq1 12519 13344 (46656) C CASE_SYN#DNA/hAT (50) 826 1 m_b1s001i23 24
+
+  seq1               12519 ACGTACGTACGTACGTACGT 12538
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.09
+CpG sites = 28, Kimura (unadjusted) = 0.49
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8247 12.50 8.35 8.67 seq1 13351 13816 (46184) A-rich#Low_complexity 1 466 (27) m_b1s001i24 25
+
+  seq1               13351 ACGTACGTACGTACGTACGT 13370
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2557 10.00 1.72 0.55 seq1 14175 14532 (45468) UNK2_SYN#Unknown 1 358 (21) m_b1s001i25 26
+
+  seq1               14175 ACGTACGTACGTACGTACGT 14194
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.98
+CpG sites = 16, Kimura (unadjusted) = 12.38
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7490 12.50 5.39 1.07 seq1 14593 14626 (45374) (TTAGGG)n#Simple_repeat 1 34 (2) m_b1s001i26 27
+
+  seq1               14593 ACGTACGTACGTACGTACGT 14612
+                              i    v     -    
+  (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2231 16.48 2.58 6.94 seq1 14608 15343 (44657) C HAT1_SYN#DNA/hAT (12) 736 1 m_b1s001i27 28
+
+  seq1               14608 ACGTACGTACGTACGTACGT 14627
+                              i    v     -    
+C HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 17.96
+CpG sites = 5, Kimura (unadjusted) = 18.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3716 39.47 8.96 5.44 seq1 15344 15694 (44306) C L1_SYN_5end#LINE/L1 (9) 351 1 m_b1s001i28 29
+
+  seq1               15344 ACGTACGTACGTACGTACGT 15363
+                              i    v     -    
+C L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 43.22
+CpG sites = 25, Kimura (unadjusted) = 43.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3591 0.00 8.97 8.25 seq1 16013 16807 (43193) C L2_SYN#LINE/L2 (9) 795 1 m_b1s001i29 30
+
+  seq1               16013 ACGTACGTACGTACGTACGT 16032
+                              i    v     -    
+C L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.42
+CpG sites = 6, Kimura (unadjusted) = 0.82
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5932 2.94 3.70 1.35 seq1 16809 16865 (43135) ERV1_SYN#LTR/ERV1 1 57 (24) m_b1s001i30 31
+
+  seq1               16809 ACGTACGTACGTACGTACGT 16828
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.08
+CpG sites = 17, Kimura (unadjusted) = 4.48
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6340 0.00 10.43 3.02 seq1 16810 17603 (42397) C GYPSY_SYN#LTR/Gypsy (43) 794 1 m_b1s001i31 32
+
+  seq1               16810 ACGTACGTACGTACGTACGT 16829
+                              i    v     -    
+C GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.32
+CpG sites = 26, Kimura (unadjusted) = 0.72
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6453 0.00 1.24 7.98 seq1 16873 17232 (42768) L1_SYN#LINE/L1 1 360 (45) m_b1s001i32 33
+
+  seq1               16873 ACGTACGTACGTACGTACGT 16892
+                              i    v     -    
+  L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.95
+CpG sites = 22, Kimura (unadjusted) = 1.35
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8882 1.63 9.19 0.07 seq1 17199 17585 (42415) + CEN_SYN#Satellite/centromeric 1 387 (25) m_b1s001i33 34
+
+  seq1               17199 ACGTACGTACGTACGTACGT 17218
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.93
+CpG sites = 14, Kimura (unadjusted) = 3.33
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+762 0.00 7.54 1.43 seq1 17586 18219 (41781) C NOCLASS_SYN (23) 634 1 m_b1s001i34 35
+
+  seq1               17586 ACGTACGTACGTACGTACGT 17605
+                              i    v     -    
+C NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.07
+CpG sites = 2, Kimura (unadjusted) = 0.47
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6590 0.00 7.54 1.43 seq1 17586 18219 (41781) C GYPSY_SYN#LTR/Gypsy (22) 634 1 m_b1s001i35 36
+
+  seq1               17586 ACGTACGTACGTACGTACGT 17605
+                              i    v     -    
+C GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.07
+CpG sites = 16, Kimura (unadjusted) = 0.47
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5357 0.00 10.90 5.45 seq1 18513 18729 (41271) C U6_SYN#snRNA (29) 217 1 m_b1s001i36 37
+
+  seq1               18513 ACGTACGTACGTACGTACGT 18532
+                              i    v     -    
+C U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.46
+CpG sites = 2, Kimura (unadjusted) = 0.86
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2246 2.60 0.32 7.70 seq1 18716 19070 (40930) C case_syn#LTR/Gypsy (20) 355 1 m_b1s001i37 38
+
+  seq1               18716 ACGTACGTACGTACGTACGT 18735
+                              i    v     -    
+C case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.49
+CpG sites = 12, Kimura (unadjusted) = 3.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7141 0.00 7.23 2.20 seq1 18882 19389 (40611) U6_SYN#snRNA 1 508 (0) m_b1s001i38 39
+
+  seq1               18882 ACGTACGTACGTACGTACGT 18901
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.36
+CpG sites = 10, Kimura (unadjusted) = 0.76
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4777 30.42 1.01 5.61 seq1 19369 19643 (40357) C A-rich#Low_complexity (37) 275 1 m_b1s001i39 40
+
+  seq1               19369 ACGTACGTACGTACGTACGT 19388
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2907 0.00 10.34 0.30 seq1 19602 19933 (40067) UNK2_SYN#Unknown 1 332 (0) m_b1s001i40 41
+
+  seq1               19602 ACGTACGTACGTACGTACGT 19621
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.62
+CpG sites = 28, Kimura (unadjusted) = 1.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5917 0.00 2.20 2.38 seq1 19984 20277 (39723) + L2_SYN#LINE/L2 1 294 (9) m_b1s001i41 42
+
+  seq1               19984 ACGTACGTACGTACGTACGT 20003
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.77
+CpG sites = 2, Kimura (unadjusted) = 1.17
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3094 0.00 2.20 2.38 seq1 19984 20277 (39723) + L2_SYN#LINE/L2 1 294 (12) m_b1s001i42 43
+
+  seq1               19984 ACGTACGTACGTACGTACGT 20003
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.77
+CpG sites = 5, Kimura (unadjusted) = 1.17
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3670 5.00 7.78 5.95 seq1 20143 21007 (38993) TELO_SYN#telomeric 1 865 (7) m_b1s001i43 44
+
+  seq1               20143 ACGTACGTACGTACGTACGT 20162
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.29
+CpG sites = 22, Kimura (unadjusted) = 6.69
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+980 5.00 4.65 3.85 seq1 20379 21218 (38782) C LSU_SYN#rRNA (12) 840 1 m_b1s001i44 45
+
+  seq1               20379 ACGTACGTACGTACGTACGT 20398
+                              i    v     -    
+C LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.25
+CpG sites = 19, Kimura (unadjusted) = 5.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3107 32.41 6.84 3.23 seq1 21219 21809 (38191) C LSU_SYN#rRNA (8) 591 1 m_b1s001i45 46
+
+  seq1               21219 ACGTACGTACGTACGTACGT 21238
+                              i    v     -    
+C LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 38.64
+CpG sites = 20, Kimura (unadjusted) = 39.04
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7552 11.80 5.23 2.64 seq1 22128 22243 (37757) DOT_SYN#DNA.hAT 1 116 (47) m_b1s001i46 47
+
+  seq1               22128 ACGTACGTACGTACGTACGT 22147
+                              i    v     -    
+  DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.08
+CpG sites = 30, Kimura (unadjusted) = 14.48
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7267 5.00 2.95 8.62 seq1 22244 22572 (37428) C GYPSY_SYN#LTR/Gypsy (20) 329 1 m_b1s001i47 48
+
+  seq1               22244 ACGTACGTACGTACGTACGT 22263
+                              i    v     -    
+C GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.37
+CpG sites = 25, Kimura (unadjusted) = 6.77
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1929 42.41 6.72 8.04 seq1 22394 22738 (37262) + L2_SYN#LINE/L2 1 345 (31) m_b1s001i48 49
+
+  seq1               22394 ACGTACGTACGTACGTACGT 22413
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 48.23
+CpG sites = 2, Kimura (unadjusted) = 48.63
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5327 0.00 10.98 5.46 seq1 23086 23440 (36560) HAT1_SYN#DNA/hAT 1 355 (36) m_b1s001i49 50
+
+  seq1               23086 ACGTACGTACGTACGTACGT 23105
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.92
+CpG sites = 13, Kimura (unadjusted) = 1.32
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+859 0.00 4.91 8.61 seq1 23413 23482 (36518) C VEC_SYN#ARTEFACT (40) 70 1 m_b1s001i50 51
+
+  seq1               23413 ACGTACGTACGTACGTACGT 23432
+                              i    v     -    
+C VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.27
+CpG sites = 14, Kimura (unadjusted) = 0.67
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8141 0.00 7.34 0.43 seq1 23636 23716 (36284) HELI_SYN#RC/Helitron 1 81 (10) m_b1s001i51 52
+
+  seq1               23636 ACGTACGTACGTACGTACGT 23655
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.83
+CpG sites = 29, Kimura (unadjusted) = 1.23
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5724 10.00 5.68 0.15 seq1 23717 24020 (35980) + CEN_SYN#Satellite/centromeric 1 304 (9) m_b1s001i52 53
+
+  seq1               23717 ACGTACGTACGTACGTACGT 23736
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.11
+CpG sites = 22, Kimura (unadjusted) = 12.51
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+241 0.00 9.94 3.50 seq1 24354 24845 (35155) + CEN_SYN#Satellite/centromeric 1 492 (25) m_b1s001i53 54
+
+  seq1               24354 ACGTACGTACGTACGTACGT 24373
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.31
+CpG sites = 27, Kimura (unadjusted) = 0.71
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8798 10.00 3.38 2.16 seq1 25014 25705 (34295) + (TTAGGG)n#Simple_repeat 1 692 (0) m_b1s001i54 55
+
+  seq1               25014 ACGTACGTACGTACGTACGT 25033
+                              i    v     -    
+  (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4845 0.00 6.90 6.66 seq1 25780 26679 (33321) TWICE_SYN#DNA/hAT 1 900 (7) m_b1s001i55 56
+
+  seq1               25780 ACGTACGTACGTACGTACGT 25799
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.96
+CpG sites = 11, Kimura (unadjusted) = 1.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7526 10.00 2.64 7.54 seq1 26609 27445 (32555) UNK2_SYN#Unknown 1 837 (39) m_b1s001i56 57
+
+  seq1               26609 ACGTACGTACGTACGTACGT 26628
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.96
+CpG sites = 2, Kimura (unadjusted) = 12.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2010 2.79 10.29 8.73 seq1 27810 28194 (31806) ALU_SYN#SINE/Alu 1 385 (24) m_b1s001i57 58
+
+  seq1               27810 ACGTACGTACGTACGTACGT 27829
+                              i    v     -    
+  ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.20
+CpG sites = 5, Kimura (unadjusted) = 4.60
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3912 3.62 3.15 4.35 seq1 28496 29276 (30724) MIR_SYN#SINE/MIR 1 781 (3) m_b1s001i58 59
+
+  seq1               28496 ACGTACGTACGTACGTACGT 28515
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.85
+CpG sites = 7, Kimura (unadjusted) = 5.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4764 0.00 2.66 7.21 seq1 28708 28954 (31046) (CA)n#Simple_repeat 1 247 (46) m_b1s001i59 60
+
+  seq1               28708 ACGTACGTACGTACGTACGT 28727
+                              i    v     -    
+  (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6824 4.32 5.86 8.17 seq1 29052 29371 (30629) + UNK2_SYN#Unknown 1 320 (0) m_b1s001i60 61
+
+  seq1               29052 ACGTACGTACGTACGTACGT 29071
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.39
+CpG sites = 11, Kimura (unadjusted) = 5.79
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7642 28.92 0.91 7.84 seq1 29372 30088 (29912) UNK2_SYN#Unknown 1 717 (26) m_b1s001i61 62
+
+  seq1               29372 ACGTACGTACGTACGTACGT 29391
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 33.44
+CpG sites = 19, Kimura (unadjusted) = 33.84
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2818 19.24 11.08 7.20 seq1 29671 30229 (29771) HAT2_SYN#DNA/hAT-Charlie 1 559 (49) m_b1s001i62 63
+
+  seq1               29671 ACGTACGTACGTACGTACGT 29690
+                              i    v     -    
+  HAT2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 22.76
+CpG sites = 28, Kimura (unadjusted) = 23.16
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6943 5.00 5.96 1.27 seq1 29736 30416 (29584) L1_SYN#LINE/L1 1 681 (20) m_b1s001i63 64
+
+  seq1               29736 ACGTACGTACGTACGTACGT 29755
+                              i    v     -    
+  L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.80
+CpG sites = 6, Kimura (unadjusted) = 6.20
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+399 12.50 7.67 0.01 seq1 30533 30616 (29384) L1_SYN_5end#LINE/L1 1 84 (15) m_b1s001i64 65
+
+  seq1               30533 ACGTACGTACGTACGTACGT 30552
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.74
+CpG sites = 28, Kimura (unadjusted) = 17.14
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1359 3.38 11.93 3.86 seq1 30603 31475 (28525) case_syn#LTR/Gypsy 1 873 (7) m_b1s001i65 66
+
+  seq1               30603 ACGTACGTACGTACGTACGT 30622
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.82
+CpG sites = 0, Kimura (unadjusted) = 5.22
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1707 0.00 7.40 8.82 seq1 31588 31901 (28099) SAT_SYN#Satellite 1 314 (13) m_b1s001i66 67
+
+  seq1               31588 ACGTACGTACGTACGTACGT 31607
+                              i    v     -    
+  SAT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.93
+CpG sites = 13, Kimura (unadjusted) = 1.33
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8384 0.00 7.74 1.29 seq1 31837 31942 (28058) C UNK2_SYN#Unknown (16) 106 1 m_b1s001i67 68
+
+  seq1               31837 ACGTACGTACGTACGTACGT 31856
+                              i    v     -    
+C UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.68
+CpG sites = 28, Kimura (unadjusted) = 1.08
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7366 10.16 6.94 0.50 seq1 31943 32524 (27476) + DNA_ONLY_SYN#DNA 1 582 (50) m_b1s001i68 69
+
+  seq1               31943 ACGTACGTACGTACGTACGT 31962
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.76
+CpG sites = 9, Kimura (unadjusted) = 14.16
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5063 0.00 4.70 6.40 seq1 32430 33129 (26871) + LSU_SYN#rRNA 1 700 (42) m_b1s001i69 70
+
+  seq1               32430 ACGTACGTACGTACGTACGT 32449
+                              i    v     -    
+  LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.28
+CpG sites = 15, Kimura (unadjusted) = 0.68
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2125 33.06 7.51 3.65 seq1 33199 33941 (26059) LSU_SYN#rRNA 1 743 (43) m_b1s001i70 71
+
+  seq1               33199 ACGTACGTACGTACGTACGT 33218
+                              i    v     -    
+  LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 34.95
+CpG sites = 8, Kimura (unadjusted) = 35.35
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3893 4.95 10.80 1.55 seq1 33637 33961 (26039) + MIR_SYN#SINE/MIR 1 325 (16) m_b1s001i71 72
+
+  seq1               33637 ACGTACGTACGTACGTACGT 33656
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.10
+CpG sites = 23, Kimura (unadjusted) = 5.50
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8838 44.59 0.70 2.16 seq1 34286 34437 (25563) C (TTAGGG)n#Simple_repeat (9) 152 1 m_b1s001i72 73
+
+  seq1               34286 ACGTACGTACGTACGTACGT 34305
+                              i    v     -    
+C (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7257 0.25 5.96 8.61 seq1 34428 35147 (24853) C GENE_SYN#nonTE (34) 720 1 m_b1s001i73 74
+
+  seq1               34428 ACGTACGTACGTACGTACGT 34447
+                              i    v     -    
+C GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.42
+CpG sites = 22, Kimura (unadjusted) = 0.82
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4190 3.30 10.09 5.85 seq1 35148 35482 (24518) TELO_SYN#telomeric 1 335 (2) m_b1s001i74 75
+
+  seq1               35148 ACGTACGTACGTACGTACGT 35167
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.53
+CpG sites = 2, Kimura (unadjusted) = 3.93
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1936 0.00 10.22 8.15 seq1 35541 36366 (23634) + HELI_SYN#RC/Helitron 1 826 (16) m_b1s001i75 76
+
+  seq1               35541 ACGTACGTACGTACGTACGT 35560
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.17
+CpG sites = 12, Kimura (unadjusted) = 0.57
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4731 0.00 7.48 1.41 seq1 36500 37149 (22851) + HELI_SYN#RC/Helitron 1 650 (22) m_b1s001i76 77
+
+  seq1               36500 ACGTACGTACGTACGTACGT 36519
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.59
+CpG sites = 6, Kimura (unadjusted) = 0.99
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1290 12.50 3.53 1.35 seq1 37241 38052 (21948) ALU_SYN#SINE/Alu 1 812 (25) m_b1s001i77 78
+
+  seq1               37241 ACGTACGTACGTACGTACGT 37260
+                              i    v     -    
+  ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.58
+CpG sites = 13, Kimura (unadjusted) = 14.98
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7618 0.00 0.66 1.17 seq1 37929 38539 (21461) C DOT_SYN#DNA.hAT (35) 611 1 m_b1s001i78 79
+
+  seq1               37929 ACGTACGTACGTACGTACGT 37948
+                              i    v     -    
+C DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.60
+CpG sites = 1, Kimura (unadjusted) = 1.00
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2827 0.00 0.66 1.17 seq1 37929 38539 (21461) C CEN_SYN#Satellite/centromeric (28) 611 1 m_b1s001i79 80
+
+  seq1               37929 ACGTACGTACGTACGTACGT 37948
+                              i    v     -    
+C CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.60
+CpG sites = 16, Kimura (unadjusted) = 1.00
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1310 12.50 4.81 8.35 seq1 38635 38757 (21243) U6_SYN#snRNA 1 123 (26) m_b1s001i80 81
+
+  seq1               38635 ACGTACGTACGTACGTACGT 38654
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.75
+CpG sites = 2, Kimura (unadjusted) = 14.15
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3636 44.82 5.61 8.99 seq1 39126 39482 (20518) C MIR_SYN#SINE/MIR (31) 357 1 m_b1s001i81 82
+
+  seq1               39126 ACGTACGTACGTACGTACGT 39145
+                              i    v     -    
+C MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.16
+CpG sites = 13, Kimura (unadjusted) = 45.56
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1861 43.88 2.47 5.76 seq1 39733 40054 (19946) + GENE_SYN#nonTE 1 322 (22) m_b1s001i82 83
+
+  seq1               39733 ACGTACGTACGTACGTACGT 39752
+                              i    v     -    
+  GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 48.80
+CpG sites = 24, Kimura (unadjusted) = 49.20
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8684 43.88 2.47 5.76 seq1 39733 40054 (19946) + MIR_SYN#SINE/MIR 1 322 (44) m_b1s001i83 84
+
+  seq1               39733 ACGTACGTACGTACGTACGT 39752
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 48.80
+CpG sites = 3, Kimura (unadjusted) = 49.20
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4450 10.00 1.53 0.33 seq1 39768 40457 (19543) CASE_SYN#DNA/hAT 1 690 (34) m_b1s001i84 85
+
+  seq1               39768 ACGTACGTACGTACGTACGT 39787
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.91
+CpG sites = 3, Kimura (unadjusted) = 13.31
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+849 10.00 3.98 2.93 seq1 40458 40735 (19265) C TWICE_SYN#LINE/L1 (46) 278 1 m_b1s001i85 86
+
+  seq1               40458 ACGTACGTACGTACGTACGT 40477
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 10.33
+CpG sites = 2, Kimura (unadjusted) = 10.73
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7998 10.00 3.98 2.93 seq1 40458 40735 (19265) C U6_SYN#snRNA (23) 278 1 m_b1s001i86 87
+
+  seq1               40458 ACGTACGTACGTACGTACGT 40477
+                              i    v     -    
+C U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 10.33
+CpG sites = 21, Kimura (unadjusted) = 10.73
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+964 10.00 0.85 0.53 seq1 40736 41522 (18478) L1_SYN#LINE/L1 1 787 (23) m_b1s001i87 88
+
+  seq1               40736 ACGTACGTACGTACGTACGT 40755
+                              i    v     -    
+  L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.27
+CpG sites = 9, Kimura (unadjusted) = 11.67
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4474 10.00 4.17 0.10 seq1 41448 41868 (18132) C CR1_SYN#LINE/CR1 (6) 421 1 m_b1s001i88 89
+
+  seq1               41448 ACGTACGTACGTACGTACGT 41467
+                              i    v     -    
+C CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.88
+CpG sites = 14, Kimura (unadjusted) = 13.28
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5987 12.50 9.48 3.66 seq1 42037 42760 (17240) UNK2_SYN#Unknown 1 724 (7) m_b1s001i89 90
+
+  seq1               42037 ACGTACGTACGTACGTACGT 42056
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.25
+CpG sites = 23, Kimura (unadjusted) = 14.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8260 0.00 2.13 2.29 seq1 43125 43934 (16066) + NOCLASS_SYN 1 810 (33) m_b1s001i90 91
+
+  seq1               43125 ACGTACGTACGTACGTACGT 43144
+                              i    v     -    
+  NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.99
+CpG sites = 8, Kimura (unadjusted) = 1.39
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2025 5.00 5.07 0.33 seq1 44224 44697 (15303) U6_SYN#snRNA 1 474 (20) m_b1s001i91 92
+
+  seq1               44224 ACGTACGTACGTACGTACGT 44243
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.76
+CpG sites = 9, Kimura (unadjusted) = 7.16
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7445 12.50 3.56 2.02 seq1 45010 45518 (14482) (CA)n#Simple_repeat 1 509 (23) m_b1s001i92 93
+
+  seq1               45010 ACGTACGTACGTACGTACGT 45029
+                              i    v     -    
+  (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6513 12.50 3.56 2.02 seq1 45010 45518 (14482) TWICE_SYN#DNA/hAT 1 509 (20) m_b1s001i93 94
+
+  seq1               45010 ACGTACGTACGTACGTACGT 45029
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.05
+CpG sites = 22, Kimura (unadjusted) = 14.45
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3452 0.00 6.42 6.60 seq1 45766 46021 (13979) + UNK1_SYN#Unknown 1 256 (34) m_b1s001i94 95
+
+  seq1               45766 ACGTACGTACGTACGTACGT 45785
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.66
+CpG sites = 16, Kimura (unadjusted) = 1.06
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3049 17.78 10.63 8.11 seq1 46081 46239 (13761) CASE_SYN#DNA/hAT 1 159 (36) m_b1s001i95 96
+
+  seq1               46081 ACGTACGTACGTACGTACGT 46100
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 21.53
+CpG sites = 6, Kimura (unadjusted) = 21.93
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2692 2.08 2.35 6.54 seq1 46120 46173 (13827) C VEC_SYN#ARTEFACT (32) 54 1 m_b1s001i96 97
+
+  seq1               46120 ACGTACGTACGTACGTACGT 46139
+                              i    v     -    
+C VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.58
+CpG sites = 24, Kimura (unadjusted) = 3.98
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7171 5.00 4.24 3.17 seq1 46144 46226 (13774) C GYPSY_SYN#LTR/Gypsy (31) 83 1 m_b1s001i97 98
+
+  seq1               46144 ACGTACGTACGTACGTACGT 46163
+                              i    v     -    
+C GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.63
+CpG sites = 10, Kimura (unadjusted) = 7.03
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5747 12.50 3.37 7.75 seq1 46207 46617 (13383) + GYPSY_SYN#LTR/Gypsy 1 411 (12) m_b1s001i98 99
+
+  seq1               46207 ACGTACGTACGTACGTACGT 46226
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.89
+CpG sites = 21, Kimura (unadjusted) = 13.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6125 5.00 3.09 1.81 seq1 46240 46351 (13649) + HAT1_SYN#DNA/hAT 1 112 (39) m_b1s001i99 100
+
+  seq1               46240 ACGTACGTACGTACGTACGT 46259
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.59
+CpG sites = 3, Kimura (unadjusted) = 6.99
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1337 35.26 3.00 1.03 seq1 46352 46411 (13589) VEC_SYN#ARTEFACT 1 60 (11) m_b1s001i100 101
+
+  seq1               46352 ACGTACGTACGTACGTACGT 46371
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 43.49
+CpG sites = 22, Kimura (unadjusted) = 43.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8143 35.26 3.00 1.03 seq1 46352 46411 (13589) GYPSY_SYN#LTR/Gypsy 1 60 (48) m_b1s001i101 102
+
+  seq1               46352 ACGTACGTACGTACGTACGT 46371
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 43.49
+CpG sites = 10, Kimura (unadjusted) = 43.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4765 26.59 1.92 0.74 seq1 46391 47165 (12835) + LSU_SYN#rRNA 1 775 (2) m_b1s001i102 103
+
+  seq1               46391 ACGTACGTACGTACGTACGT 46410
+                              i    v     -    
+  LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 28.93
+CpG sites = 2, Kimura (unadjusted) = 29.33
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3326 22.22 4.44 8.39 seq1 46765 47452 (12548) L2_SYN#LINE/L2 1 688 (4) m_b1s001i103 104
+
+  seq1               46765 ACGTACGTACGTACGTACGT 46784
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 28.36
+CpG sites = 21, Kimura (unadjusted) = 28.76
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6145 0.99 8.71 7.83 seq1 46779 47297 (12703) C ALU_SYN#SINE/Alu (3) 519 1 m_b1s001i104 105
+
+  seq1               46779 ACGTACGTACGTACGTACGT 46798
+                              i    v     -    
+C ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.65
+CpG sites = 17, Kimura (unadjusted) = 2.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7450 5.00 1.41 7.61 seq1 47013 47799 (12201) + CEN_SYN#Satellite/centromeric 1 787 (21) m_b1s001i105 106
+
+  seq1               47013 ACGTACGTACGTACGTACGT 47032
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 7.00
+CpG sites = 30, Kimura (unadjusted) = 7.40
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8522 3.11 7.83 6.94 seq1 48000 48425 (11575) TC1_SYN#DNA/TcMar-Tc1 1 426 (11) m_b1s001i106 107
+
+  seq1               48000 ACGTACGTACGTACGTACGT 48019
+                              i    v     -    
+  TC1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.91
+CpG sites = 15, Kimura (unadjusted) = 4.31
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4420 10.00 6.30 4.57 seq1 48149 48355 (11645) C UNK2_SYN#Unknown (1) 207 1 m_b1s001i107 108
+
+  seq1               48149 ACGTACGTACGTACGTACGT 48168
+                              i    v     -    
+C UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.97
+CpG sites = 17, Kimura (unadjusted) = 12.37
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2622 0.00 3.53 5.76 seq1 48256 48757 (11243) A-rich#Low_complexity 1 502 (10) m_b1s001i108 109
+
+  seq1               48256 ACGTACGTACGTACGTACGT 48275
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7516 38.15 11.99 2.99 seq1 48650 49040 (10960) + HELI_SYN#RC/Helitron 1 391 (10) m_b1s001i109 110
+
+  seq1               48650 ACGTACGTACGTACGTACGT 48669
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 47.25
+CpG sites = 17, Kimura (unadjusted) = 47.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1761 11.55 9.03 5.25 seq1 49112 49272 (10728) C A-rich#Low_complexity (31) 161 1 m_b1s001i110 111
+
+  seq1               49112 ACGTACGTACGTACGTACGT 49131
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3670 5.00 7.80 2.82 seq1 49242 49765 (10235) A-rich#Low_complexity 1 524 (33) m_b1s001i111 112
+
+  seq1               49242 ACGTACGTACGTACGTACGT 49261
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7130 5.00 7.80 2.82 seq1 49242 49765 (10235) A-rich#Low_complexity 1 524 (17) m_b1s001i112 113
+
+  seq1               49242 ACGTACGTACGTACGTACGT 49261
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3517 0.00 3.22 2.00 seq1 49473 49653 (10347) C (CA)n#Simple_repeat (0) 181 1 m_b1s001i113 114
+
+  seq1               49473 ACGTACGTACGTACGTACGT 49492
+                              i    v     -    
+C (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2366 4.70 2.25 8.52 seq1 49558 49957 (10043) TC1_SYN#DNA/TcMar-Tc1 1 400 (8) m_b1s001i114 115
+
+  seq1               49558 ACGTACGTACGTACGTACGT 49577
+                              i    v     -    
+  TC1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.35
+CpG sites = 6, Kimura (unadjusted) = 6.75
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+580 10.00 10.67 5.48 seq1 50247 50873 (9127) + U6_SYN#snRNA 1 627 (37) m_b1s001i115 116
+
+  seq1               50247 ACGTACGTACGTACGTACGT 50266
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.37
+CpG sites = 30, Kimura (unadjusted) = 13.77
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+212 12.50 1.29 2.15 seq1 50587 51048 (8952) C CR1_SYN#LINE/CR1 (14) 462 1 m_b1s001i116 117
+
+  seq1               50587 ACGTACGTACGTACGTACGT 50606
+                              i    v     -    
+C CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.36
+CpG sites = 24, Kimura (unadjusted) = 14.76
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8260 0.00 9.65 6.80 seq1 51438 51714 (8286) + ALU_SYN#SINE/Alu 1 277 (1) m_b1s001i117 118
+
+  seq1               51438 ACGTACGTACGTACGTACGT 51457
+                              i    v     -    
+  ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.25
+CpG sites = 8, Kimura (unadjusted) = 0.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1620 0.00 8.02 1.96 seq1 51933 52461 (7539) U6_SYN#snRNA 1 529 (45) m_b1s001i118 119
+
+  seq1               51933 ACGTACGTACGTACGTACGT 51952
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.83
+CpG sites = 10, Kimura (unadjusted) = 1.23
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6134 10.00 9.94 6.47 seq1 52058 52187 (7813) C A-rich#Low_complexity (10) 130 1 m_b1s001i119 120
+
+  seq1               52058 ACGTACGTACGTACGTACGT 52077
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5115 0.00 11.34 8.56 seq1 52537 53302 (6698) + CEN_SYN#Satellite/centromeric 1 766 (30) m_b1s001i120 121
+
+  seq1               52537 ACGTACGTACGTACGTACGT 52556
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.65
+CpG sites = 3, Kimura (unadjusted) = 1.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2216 0.00 7.69 6.36 seq1 52783 53597 (6403) L1_SYN_5end#LINE/L1 1 815 (1) m_b1s001i121 122
+
+  seq1               52783 ACGTACGTACGTACGTACGT 52802
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.22
+CpG sites = 24, Kimura (unadjusted) = 0.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6093 0.00 7.69 6.36 seq1 52783 53597 (6403) HAT2_SYN#DNA/hAT-Charlie 1 815 (13) m_b1s001i122 123
+
+  seq1               52783 ACGTACGTACGTACGTACGT 52802
+                              i    v     -    
+  HAT2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.22
+CpG sites = 27, Kimura (unadjusted) = 0.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8107 29.16 0.13 7.46 seq1 53598 54366 (5634) C (CA)n#Simple_repeat (24) 769 1 m_b1s001i123 124
+
+  seq1               53598 ACGTACGTACGTACGTACGT 53617
+                              i    v     -    
+C (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6465 2.96 5.39 5.15 seq1 54589 55074 (4926) + DOT_SYN#DNA.hAT 1 486 (6) m_b1s001i124 125
+
+  seq1               54589 ACGTACGTACGTACGTACGT 54608
+                              i    v     -    
+  DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.53
+CpG sites = 22, Kimura (unadjusted) = 3.93
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5719 0.00 8.05 1.52 seq1 54818 55323 (4677) VEC_SYN#ARTEFACT 1 506 (24) m_b1s001i125 126
+
+  seq1               54818 ACGTACGTACGTACGTACGT 54837
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.53
+CpG sites = 14, Kimura (unadjusted) = 0.93
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6740 0.00 7.74 8.87 seq1 55324 56146 (3854) C L1_SYN_5end#LINE/L1 (18) 823 1 m_b1s001i126 127
+
+  seq1               55324 ACGTACGTACGTACGTACGT 55343
+                              i    v     -    
+C L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.75
+CpG sites = 17, Kimura (unadjusted) = 1.15
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3856 10.00 1.97 6.30 seq1 55332 55666 (4334) CASE_SYN#DNA/hAT 1 335 (22) m_b1s001i127 128
+
+  seq1               55332 ACGTACGTACGTACGTACGT 55351
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.14
+CpG sites = 23, Kimura (unadjusted) = 12.54
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+183 15.26 3.69 4.11 seq1 55380 56193 (3807) C HELI_SYN#RC/Helitron (39) 814 1 m_b1s001i128 129
+
+  seq1               55380 ACGTACGTACGTACGTACGT 55399
+                              i    v     -    
+C HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 18.18
+CpG sites = 16, Kimura (unadjusted) = 18.58
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1611 1.81 4.66 2.01 seq1 56575 57369 (2631) + HELI_SYN#RC/Helitron 1 795 (1) m_b1s001i129 130
+
+  seq1               56575 ACGTACGTACGTACGTACGT 56594
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.62
+CpG sites = 23, Kimura (unadjusted) = 3.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1752 1.81 4.66 2.01 seq1 56575 57369 (2631) + ERV1_SYN#LTR/ERV1 1 795 (48) m_b1s001i130 131
+
+  seq1               56575 ACGTACGTACGTACGTACGT 56594
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.62
+CpG sites = 3, Kimura (unadjusted) = 3.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7607 43.76 11.55 7.57 seq1 57764 57942 (2058) GENE_SYN#nonTE 1 179 (45) m_b1s001i131 132
+
+  seq1               57764 ACGTACGTACGTACGTACGT 57783
+                              i    v     -    
+  GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 49.65
+CpG sites = 10, Kimura (unadjusted) = 50.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+511 43.76 11.55 7.57 seq1 57764 57942 (2058) VEC_SYN#ARTEFACT 1 179 (14) m_b1s001i132 133
+
+  seq1               57764 ACGTACGTACGTACGTACGT 57783
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 49.65
+CpG sites = 0, Kimura (unadjusted) = 50.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1577 12.50 8.38 8.35 seq1 58095 58576 (1424) + HELI_SYN#RC/Helitron 1 482 (4) m_b1s001i133 134
+
+  seq1               58095 ACGTACGTACGTACGTACGT 58114
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.94
+CpG sites = 10, Kimura (unadjusted) = 16.34
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8075 38.53 2.13 3.67 seq1 58577 59237 (763) TELO_SYN#telomeric 1 661 (37) m_b1s001i134 135
+
+  seq1               58577 ACGTACGTACGTACGTACGT 58596
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.38
+CpG sites = 4, Kimura (unadjusted) = 45.78
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8436 38.53 2.13 3.67 seq1 58577 59237 (763) CR1_SYN#LINE/CR1 1 661 (48) m_b1s001i135 136
+
+  seq1               58577 ACGTACGTACGTACGTACGT 58596
+                              i    v     -    
+  CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.38
+CpG sites = 30, Kimura (unadjusted) = 45.78
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5755 26.67 11.43 7.93 seq1 59171 59866 (134) + U6_SYN#snRNA 1 696 (37) m_b1s001i136 137
+
+  seq1               59171 ACGTACGTACGTACGTACGT 59190
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 27.56
+CpG sites = 11, Kimura (unadjusted) = 27.96
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4043 0.00 1.42 2.52 seq2 191 598 (29402) C DNA_ONLY_SYN#DNA (27) 408 1 m_b1s001i137 138
+
+  seq2                 191 ACGTACGTACGTACGTACGT 210
+                              i    v     -    
+C DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.26
+CpG sites = 14, Kimura (unadjusted) = 0.66
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8899 0.00 1.17 5.58 seq2 460 832 (29168) + CEN_SYN#Satellite/centromeric 1 373 (2) m_b1s001i138 139
+
+  seq2                 460 ACGTACGTACGTACGTACGT 479
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.02
+CpG sites = 6, Kimura (unadjusted) = 0.42
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3142 10.00 9.12 2.08 seq2 631 1475 (28525) + DNA_ONLY_SYN#DNA 1 845 (40) m_b1s001i139 140
+
+  seq2                 631 ACGTACGTACGTACGTACGT 650
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.29
+CpG sites = 17, Kimura (unadjusted) = 11.69
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5430 0.00 9.21 6.33 seq2 1001 1723 (28277) C GENE_SYN#nonTE (11) 723 1 m_b1s001i140 141
+
+  seq2                1001 ACGTACGTACGTACGTACGT 1020
+                              i    v     -    
+C GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.18
+CpG sites = 2, Kimura (unadjusted) = 0.58
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8970 0.00 2.36 2.64 seq2 1135 1204 (28796) + A-rich#Low_complexity 1 70 (9) m_b1s001i141 142
+
+  seq2                1135 ACGTACGTACGTACGTACGT 1154
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8483 10.00 5.78 1.02 seq2 1208 1348 (28652) + TWICE_SYN#DNA/hAT 1 141 (6) m_b1s001i142 143
+
+  seq2                1208 ACGTACGTACGTACGTACGT 1227
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.33
+CpG sites = 13, Kimura (unadjusted) = 11.73
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5670 0.00 3.84 7.76 seq2 1538 1898 (28102) C DOT_SYN#DNA.hAT (36) 361 1 m_b1s001i143 144
+
+  seq2                1538 ACGTACGTACGTACGTACGT 1557
+                              i    v     -    
+C DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.32
+CpG sites = 19, Kimura (unadjusted) = 0.72
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3648 0.00 0.82 6.20 seq2 2278 2976 (27024) + (CA)n#Simple_repeat 1 699 (27) m_b1s001i144 145
+
+  seq2                2278 ACGTACGTACGTACGTACGT 2297
+                              i    v     -    
+  (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5098 12.50 1.91 4.15 seq2 3368 3765 (26235) C case_syn#LTR/Gypsy (16) 398 1 m_b1s001i145 146
+
+  seq2                3368 ACGTACGTACGTACGTACGT 3387
+                              i    v     -    
+C case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.86
+CpG sites = 2, Kimura (unadjusted) = 15.26
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3450 2.88 8.50 1.04 seq2 3388 3680 (26320) TELO_SYN#telomeric 1 293 (14) m_b1s001i146 147
+
+  seq2                3388 ACGTACGTACGTACGTACGT 3407
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.39
+CpG sites = 20, Kimura (unadjusted) = 4.79
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1895 0.00 4.10 2.90 seq2 3681 4280 (25720) + ERV1_SYN#LTR/ERV1 1 600 (17) m_b1s001i147 148
+
+  seq2                3681 ACGTACGTACGTACGTACGT 3700
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.63
+CpG sites = 3, Kimura (unadjusted) = 1.03
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2428 5.00 11.51 4.72 seq2 4344 5079 (24921) LSU_SYN#rRNA 1 736 (41) m_b1s001i148 149
+
+  seq2                4344 ACGTACGTACGTACGTACGT 4363
+                              i    v     -    
+  LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.62
+CpG sites = 30, Kimura (unadjusted) = 7.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6497 0.00 1.74 4.12 seq2 4979 5261 (24739) case_syn#LTR/Gypsy 1 283 (7) m_b1s001i149 150
+
+  seq2                4979 ACGTACGTACGTACGTACGT 4998
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.89
+CpG sites = 5, Kimura (unadjusted) = 1.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3505 31.29 0.90 3.98 seq2 5368 5463 (24537) ALU_SYN#SINE/Alu 1 96 (48) m_b1s001i150 151
+
+  seq2                5368 ACGTACGTACGTACGTACGT 5387
+                              i    v     -    
+  ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 37.01
+CpG sites = 16, Kimura (unadjusted) = 37.41
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6853 5.00 4.56 7.48 seq2 5450 5701 (24299) CR1_SYN#LINE/CR1 1 252 (38) m_b1s001i151 152
+
+  seq2                5450 ACGTACGTACGTACGTACGT 5469
+                              i    v     -    
+  CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.51
+CpG sites = 19, Kimura (unadjusted) = 6.91
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6074 10.00 7.05 2.01 seq2 6038 6753 (23247) VEC_SYN#ARTEFACT 1 716 (33) m_b1s001i152 153
+
+  seq2                6038 ACGTACGTACGTACGTACGT 6057
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.22
+CpG sites = 21, Kimura (unadjusted) = 13.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7176 2.09 6.41 6.54 seq2 6299 6513 (23487) TWICE_SYN#LINE/L1 1 215 (18) m_b1s001i153 154
+
+  seq2                6299 ACGTACGTACGTACGTACGT 6318
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.24
+CpG sites = 15, Kimura (unadjusted) = 3.64
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5894 0.00 7.16 2.56 seq2 6407 7244 (22756) A-rich#Low_complexity 1 838 (2) m_b1s001i154 155
+
+  seq2                6407 ACGTACGTACGTACGTACGT 6426
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5826 0.82 2.11 0.02 seq2 6498 7382 (22618) UNK1_SYN#Unknown 1 885 (50) m_b1s001i155 156
+
+  seq2                6498 ACGTACGTACGTACGTACGT 6517
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.45
+CpG sites = 3, Kimura (unadjusted) = 1.85
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4294 11.61 2.95 3.87 seq2 7490 7905 (22095) C ALU_SYN#SINE/Alu (39) 416 1 m_b1s001i156 157
+
+  seq2                7490 ACGTACGTACGTACGTACGT 7509
+                              i    v     -    
+C ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.63
+CpG sites = 0, Kimura (unadjusted) = 16.03
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2891 1.17 1.74 0.19 seq2 8119 8799 (21201) L2_SYN#LINE/L2 1 681 (13) m_b1s001i157 158
+
+  seq2                8119 ACGTACGTACGTACGTACGT 8138
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.01
+CpG sites = 29, Kimura (unadjusted) = 2.41
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1532 4.64 9.02 4.45 seq2 8800 8890 (21110) C L1_SYN_5end#LINE/L1 (14) 91 1 m_b1s001i158 159
+
+  seq2                8800 ACGTACGTACGTACGTACGT 8819
+                              i    v     -    
+C L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.98
+CpG sites = 26, Kimura (unadjusted) = 6.38
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7105 51.34 5.37 5.87 seq2 8891 9157 (20843) + L2_SYN#LINE/L2 1 267 (36) m_b1s001i159 160
+
+  seq2                8891 ACGTACGTACGTACGTACGT 8910
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 57.20
+CpG sites = 4, Kimura (unadjusted) = 57.60
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6633 12.50 2.51 0.78 seq2 9341 9538 (20462) C CASE_SYN#DNA/hAT (34) 198 1 m_b1s001i160 161
+
+  seq2                9341 ACGTACGTACGTACGTACGT 9360
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.57
+CpG sites = 21, Kimura (unadjusted) = 16.97
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8240 4.60 8.28 2.69 seq2 9585 10266 (19734) HELI_SYN#RC/Helitron 1 682 (46) m_b1s001i161 162
+
+  seq2                9585 ACGTACGTACGTACGTACGT 9604
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.39
+CpG sites = 26, Kimura (unadjusted) = 6.79
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2687 38.89 5.24 2.28 seq2 9972 10624 (19376) L1_SYN_5end#LINE/L1 1 653 (33) m_b1s001i162 163
+
+  seq2                9972 ACGTACGTACGTACGTACGT 9991
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 46.96
+CpG sites = 19, Kimura (unadjusted) = 47.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4357 12.50 9.29 7.85 seq2 10668 11481 (18519) tRNA_SYN#tRNA 1 814 (34) m_b1s001i163 164
+
+  seq2               10668 ACGTACGTACGTACGTACGT 10687
+                              i    v     -    
+  tRNA_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.02
+CpG sites = 18, Kimura (unadjusted) = 14.42
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6035 12.50 3.72 5.36 seq2 11429 11463 (18537) + NOCLASS_SYN 1 35 (31) m_b1s001i164 165
+
+  seq2               11429 ACGTACGTACGTACGTACGT 11448
+                              i    v     -    
+  NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.67
+CpG sites = 24, Kimura (unadjusted) = 17.07
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6372 5.00 11.13 2.89 seq2 11455 11641 (18359) C CEN_SYN#Satellite/centromeric (33) 187 1 m_b1s001i165 166
+
+  seq2               11455 ACGTACGTACGTACGTACGT 11474
+                              i    v     -    
+C CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.96
+CpG sites = 5, Kimura (unadjusted) = 6.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+356 3.80 11.71 4.32 seq2 11642 11871 (18129) tRNA_SYN#tRNA 1 230 (17) m_b1s001i166 167
+
+  seq2               11642 ACGTACGTACGTACGTACGT 11661
+                              i    v     -    
+  tRNA_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.22
+CpG sites = 25, Kimura (unadjusted) = 4.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5297 4.62 6.66 2.63 seq2 11990 12768 (17232) C LSU_SYN#rRNA (4) 779 1 m_b1s001i167 168
+
+  seq2               11990 ACGTACGTACGTACGTACGT 12009
+                              i    v     -    
+C LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.85
+CpG sites = 22, Kimura (unadjusted) = 6.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5668 4.62 6.66 2.63 seq2 11990 12768 (17232) C UNK1_SYN#Unknown (43) 779 1 m_b1s001i168 169
+
+  seq2               11990 ACGTACGTACGTACGTACGT 12009
+                              i    v     -    
+C UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.85
+CpG sites = 19, Kimura (unadjusted) = 6.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6900 0.00 8.57 2.62 seq2 12239 12886 (17114) CR1_SYN#LINE/CR1 1 648 (35) m_b1s001i169 170
+
+  seq2               12239 ACGTACGTACGTACGTACGT 12258
+                              i    v     -    
+  CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.74
+CpG sites = 30, Kimura (unadjusted) = 1.14
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6724 10.00 7.55 0.22 seq2 12495 12527 (17473) + MIR_SYN#SINE/MIR 1 33 (37) m_b1s001i170 171
+
+  seq2               12495 ACGTACGTACGTACGTACGT 12514
+                              i    v     -    
+  MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.27
+CpG sites = 23, Kimura (unadjusted) = 12.67
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4328 10.00 7.55 0.22 seq2 12495 12527 (17473) + HAT2_SYN#DNA/hAT-Charlie 1 33 (23) m_b1s001i171 172
+
+  seq2               12495 ACGTACGTACGTACGTACGT 12514
+                              i    v     -    
+  HAT2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.27
+CpG sites = 28, Kimura (unadjusted) = 12.67
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3878 0.30 5.34 8.62 seq2 12598 12705 (17295) + A-rich#Low_complexity 1 108 (20) m_b1s001i172 173
+
+  seq2               12598 ACGTACGTACGTACGTACGT 12617
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6058 17.58 0.80 6.14 seq2 12852 13518 (16482) + GYPSY_SYN#LTR/Gypsy 1 667 (30) m_b1s001i173 174
+
+  seq2               12852 ACGTACGTACGTACGTACGT 12871
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 22.67
+CpG sites = 29, Kimura (unadjusted) = 23.07
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7251 4.38 5.66 4.15 seq2 13611 13937 (16063) ERV1_SYN#LTR/ERV1 1 327 (33) m_b1s001i174 175
+
+  seq2               13611 ACGTACGTACGTACGTACGT 13630
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.49
+CpG sites = 16, Kimura (unadjusted) = 5.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+814 4.38 5.66 4.15 seq2 13611 13937 (16063) ERV1_SYN#LTR/ERV1 1 327 (0) m_b1s001i175 176
+
+  seq2               13611 ACGTACGTACGTACGTACGT 13630
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.49
+CpG sites = 1, Kimura (unadjusted) = 5.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5519 18.30 5.48 1.67 seq2 13938 14013 (15987) C TWICE_SYN#DNA/hAT (7) 76 1 m_b1s001i176 177
+
+  seq2               13938 ACGTACGTACGTACGTACGT 13957
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 23.57
+CpG sites = 29, Kimura (unadjusted) = 23.97
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8264 10.00 4.22 4.97 seq2 13942 14303 (15697) (CA)n#Simple_repeat 1 362 (19) m_b1s001i177 178
+
+  seq2               13942 ACGTACGTACGTACGTACGT 13961
+                              i    v     -    
+  (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7755 10.00 9.31 0.56 seq2 14339 14873 (15127) CASE_SYN#DNA/hAT 1 535 (19) m_b1s001i178 179
+
+  seq2               14339 ACGTACGTACGTACGTACGT 14358
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.55
+CpG sites = 13, Kimura (unadjusted) = 13.95
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8003 10.00 9.31 0.56 seq2 14339 14873 (15127) ERV1_SYN#LTR/ERV1 1 535 (31) m_b1s001i179 180
+
+  seq2               14339 ACGTACGTACGTACGTACGT 14358
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.55
+CpG sites = 14, Kimura (unadjusted) = 13.95
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+818 0.00 3.71 1.24 seq2 15031 15883 (14117) TWICE_SYN#LINE/L1 1 853 (19) m_b1s001i180 181
+
+  seq2               15031 ACGTACGTACGTACGTACGT 15050
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.07
+CpG sites = 5, Kimura (unadjusted) = 0.47
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1246 12.50 6.40 0.83 seq2 15803 15893 (14107) ERV1_SYN#LTR/ERV1 1 91 (9) m_b1s001i181 182
+
+  seq2               15803 ACGTACGTACGTACGTACGT 15822
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.30
+CpG sites = 6, Kimura (unadjusted) = 13.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+317 12.50 6.40 0.83 seq2 15803 15893 (14107) DNA_ONLY_SYN#DNA 1 91 (49) m_b1s001i182 183
+
+  seq2               15803 ACGTACGTACGTACGTACGT 15822
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.30
+CpG sites = 30, Kimura (unadjusted) = 13.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8607 4.47 7.77 5.04 seq2 15816 16648 (13352) + L1_SYN_5end#LINE/L1 1 833 (7) m_b1s001i183 184
+
+  seq2               15816 ACGTACGTACGTACGTACGT 15835
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.78
+CpG sites = 28, Kimura (unadjusted) = 6.18
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1529 0.91 10.39 0.81 seq2 16137 16853 (13147) C CASE_SYN#DNA/hAT (41) 717 1 m_b1s001i184 185
+
+  seq2               16137 ACGTACGTACGTACGTACGT 16156
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.81
+CpG sites = 23, Kimura (unadjusted) = 2.21
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1616 5.00 1.38 4.07 seq2 16854 17020 (12980) C UNK1_SYN#Unknown (33) 167 1 m_b1s001i185 186
+
+  seq2               16854 ACGTACGTACGTACGTACGT 16873
+                              i    v     -    
+C UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.84
+CpG sites = 12, Kimura (unadjusted) = 7.24
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8889 5.00 1.38 4.07 seq2 16854 17020 (12980) C L1_SYN#LINE/L1 (40) 167 1 m_b1s001i186 187
+
+  seq2               16854 ACGTACGTACGTACGTACGT 16873
+                              i    v     -    
+C L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.84
+CpG sites = 5, Kimura (unadjusted) = 7.24
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4115 4.65 5.48 4.03 seq2 17021 17810 (12190) C HAT2_SYN#DNA/hAT-Charlie (29) 790 1 m_b1s001i187 188
+
+  seq2               17021 ACGTACGTACGTACGTACGT 17040
+                              i    v     -    
+C HAT2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.12
+CpG sites = 6, Kimura (unadjusted) = 6.52
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7810 12.50 10.33 8.36 seq2 17989 18402 (11598) TELO_SYN#telomeric 1 414 (43) m_b1s001i188 189
+
+  seq2               17989 ACGTACGTACGTACGTACGT 18008
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.50
+CpG sites = 17, Kimura (unadjusted) = 14.90
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5231 12.50 3.38 4.93 seq2 18022 18815 (11185) + UNK1_SYN#Unknown 1 794 (7) m_b1s001i189 190
+
+  seq2               18022 ACGTACGTACGTACGTACGT 18041
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.25
+CpG sites = 14, Kimura (unadjusted) = 15.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6788 12.50 3.38 4.93 seq2 18022 18815 (11185) + UNK1_SYN#Unknown 1 794 (40) m_b1s001i190 191
+
+  seq2               18022 ACGTACGTACGTACGTACGT 18041
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.25
+CpG sites = 28, Kimura (unadjusted) = 15.65
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4122 2.35 7.48 2.18 seq2 18928 19353 (10647) C (CA)n#Simple_repeat (50) 426 1 m_b1s001i191 192
+
+  seq2               18928 ACGTACGTACGTACGTACGT 18947
+                              i    v     -    
+C (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2596 5.43 11.66 8.20 seq2 19354 20206 (9794) C CEN_SYN#Satellite/centromeric (10) 853 1 m_b1s001i192 193
+
+  seq2               19354 ACGTACGTACGTACGTACGT 19373
+                              i    v     -    
+C CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.85
+CpG sites = 14, Kimura (unadjusted) = 7.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4782 5.00 6.56 2.38 seq2 20112 20810 (9190) GYPSY_SYN#LTR/Gypsy 1 699 (11) m_b1s001i193 194
+
+  seq2               20112 ACGTACGTACGTACGTACGT 20131
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.65
+CpG sites = 3, Kimura (unadjusted) = 7.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8715 5.00 3.91 8.71 seq2 20811 21451 (8549) + SAT_SYN#Satellite 1 641 (31) m_b1s001i194 195
+
+  seq2               20811 ACGTACGTACGTACGTACGT 20830
+                              i    v     -    
+  SAT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.97
+CpG sites = 21, Kimura (unadjusted) = 6.37
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7819 10.00 0.80 4.32 seq2 20947 21450 (8550) (TTAGGG)n#Simple_repeat 1 504 (39) m_b1s001i195 196
+
+  seq2               20947 ACGTACGTACGTACGTACGT 20966
+                              i    v     -    
+  (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3063 38.62 2.79 0.75 seq2 21393 21895 (8105) C DNA_ONLY_SYN#DNA (32) 503 1 m_b1s001i196 197
+
+  seq2               21393 ACGTACGTACGTACGTACGT 21412
+                              i    v     -    
+C DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 42.14
+CpG sites = 20, Kimura (unadjusted) = 42.54
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1634 0.00 9.96 3.37 seq2 21896 21925 (8075) + GYPSY_SYN#LTR/Gypsy 1 30 (24) m_b1s001i197 198
+
+  seq2               21896 ACGTACGTACGTACGTACGT 21915
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.74
+CpG sites = 20, Kimura (unadjusted) = 1.14
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+693 0.00 9.96 3.37 seq2 21896 21925 (8075) + L1_SYN#LINE/L1 1 30 (34) m_b1s001i198 199
+
+  seq2               21896 ACGTACGTACGTACGTACGT 21915
+                              i    v     -    
+  L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.74
+CpG sites = 17, Kimura (unadjusted) = 1.14
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4048 12.50 9.64 5.24 seq2 22304 22435 (7565) (CA)n#Simple_repeat 1 132 (23) m_b1s001i199 200
+
+  seq2               22304 ACGTACGTACGTACGTACGT 22323
+                              i    v     -    
+  (CA)n                  1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8893 12.50 3.75 0.17 seq2 22829 23234 (6766) C A-rich#Low_complexity (31) 406 1 m_b1s001i200 201
+
+  seq2               22829 ACGTACGTACGTACGTACGT 22848
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5772 0.00 10.93 1.51 seq2 22954 23259 (6741) HAT1_SYN#DNA/hAT 1 306 (6) m_b1s001i201 202
+
+  seq2               22954 ACGTACGTACGTACGTACGT 22973
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.04
+CpG sites = 26, Kimura (unadjusted) = 0.44
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5069 0.00 11.52 0.13 seq2 23238 23576 (6424) + A-rich#Low_complexity 1 339 (41) m_b1s001i202 203
+
+  seq2               23238 ACGTACGTACGTACGTACGT 23257
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6522 5.00 8.57 3.12 seq2 23845 23877 (6123) UNK1_SYN#Unknown 1 33 (11) m_b1s001i203 204
+
+  seq2               23845 ACGTACGTACGTACGTACGT 23864
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.15
+CpG sites = 9, Kimura (unadjusted) = 6.55
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3400 5.00 8.57 3.12 seq2 23845 23877 (6123) HAT1_SYN#DNA/hAT 1 33 (6) m_b1s001i204 205
+
+  seq2               23845 ACGTACGTACGTACGTACGT 23864
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.15
+CpG sites = 3, Kimura (unadjusted) = 6.55
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4536 10.00 8.89 6.78 seq2 24235 24863 (5137) C MIR_SYN#SINE/MIR (44) 629 1 m_b1s001i205 206
+
+  seq2               24235 ACGTACGTACGTACGTACGT 24254
+                              i    v     -    
+C MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.98
+CpG sites = 3, Kimura (unadjusted) = 13.38
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3962 5.00 9.90 4.03 seq2 24752 24919 (5081) VEC_SYN#ARTEFACT 1 168 (29) m_b1s001i206 207
+
+  seq2               24752 ACGTACGTACGTACGTACGT 24771
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.30
+CpG sites = 12, Kimura (unadjusted) = 6.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2927 3.33 7.50 4.45 seq2 24983 25259 (4741) CEN_SYN#Satellite/centromeric 1 277 (6) m_b1s001i207 208
+
+  seq2               24983 ACGTACGTACGTACGTACGT 25002
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.89
+CpG sites = 4, Kimura (unadjusted) = 4.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1878 3.33 7.50 4.45 seq2 24983 25259 (4741) ERV1_SYN#LTR/ERV1 1 277 (21) m_b1s001i208 209
+
+  seq2               24983 ACGTACGTACGTACGTACGT 25002
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 3.89
+CpG sites = 17, Kimura (unadjusted) = 4.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3766 9.12 7.57 1.07 seq2 25561 26253 (3747) C MIR_SYN#SINE/MIR (24) 693 1 m_b1s001i209 210
+
+  seq2               25561 ACGTACGTACGTACGTACGT 25580
+                              i    v     -    
+C MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.09
+CpG sites = 18, Kimura (unadjusted) = 11.49
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5236 5.00 10.32 8.19 seq2 26335 26982 (3018) CASE_SYN#DNA/hAT 1 648 (4) m_b1s001i210 211
+
+  seq2               26335 ACGTACGTACGTACGTACGT 26354
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.43
+CpG sites = 8, Kimura (unadjusted) = 6.83
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6121 10.00 6.20 1.09 seq2 26983 27192 (2808) case_syn#LTR/Gypsy 1 210 (46) m_b1s001i211 212
+
+  seq2               26983 ACGTACGTACGTACGTACGT 27002
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.50
+CpG sites = 24, Kimura (unadjusted) = 11.90
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2557 2.62 3.74 6.73 seq2 27343 27553 (2447) GYPSY_SYN#LTR/Gypsy 1 211 (4) m_b1s001i212 213
+
+  seq2               27343 ACGTACGTACGTACGTACGT 27362
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.82
+CpG sites = 30, Kimura (unadjusted) = 3.22
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7419 10.00 8.79 7.88 seq2 27833 28659 (1341) VEC_SYN#ARTEFACT 1 827 (42) m_b1s001i213 214
+
+  seq2               27833 ACGTACGTACGTACGTACGT 27852
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.95
+CpG sites = 23, Kimura (unadjusted) = 13.35
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8447 16.44 10.00 6.22 seq2 28660 29005 (995) TELO_SYN#telomeric 1 346 (0) m_b1s001i214 215
+
+  seq2               28660 ACGTACGTACGTACGTACGT 28679
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 17.76
+CpG sites = 1, Kimura (unadjusted) = 18.16
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+363 12.50 5.15 7.46 seq2 29006 29118 (882) L1_SYN_5end#LINE/L1 1 113 (38) m_b1s001i215 216
+
+  seq2               29006 ACGTACGTACGTACGTACGT 29025
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.72
+CpG sites = 16, Kimura (unadjusted) = 15.12
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5055 10.00 6.77 5.82 seq2 29072 29702 (298) + LSU_SYN#rRNA 1 631 (17) m_b1s001i216 217
+
+  seq2               29072 ACGTACGTACGTACGTACGT 29091
+                              i    v     -    
+  LSU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.69
+CpG sites = 13, Kimura (unadjusted) = 13.09
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+667 0.00 0.79 6.06 seq2 29328 29802 (198) + NOCLASS_SYN 1 475 (47) m_b1s001i217 218
+
+  seq2               29328 ACGTACGTACGTACGTACGT 29347
+                              i    v     -    
+  NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.96
+CpG sites = 14, Kimura (unadjusted) = 1.36
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3340 15.99 6.94 0.03 contig_score_3 64 768 (7232) + HELI_SYN#RC/Helitron 1 705 (25) m_b1s001i218 219
+
+  contig_score_         64 ACGTACGTACGTACGTACGT 83
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.51
+CpG sites = 6, Kimura (unadjusted) = 16.91
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6000 5.00 5.25 6.50 contig_score_3 769 1352 (6648) UNK1_SYN#Unknown 1 584 (32) m_b1s001i219 220
+
+  contig_score_        769 ACGTACGTACGTACGTACGT 788
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.78
+CpG sites = 16, Kimura (unadjusted) = 7.18
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7777 10.00 9.13 5.83 contig_score_3 1398 1729 (6271) C HAT1_SYN#DNA/hAT (46) 332 1 m_b1s001i220 221
+
+  contig_score_       1398 ACGTACGTACGTACGTACGT 1417
+                              i    v     -    
+C HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.64
+CpG sites = 20, Kimura (unadjusted) = 13.04
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3592 36.06 11.85 2.73 contig_score_3 1867 2056 (5944) + TWICE_SYN#DNA/hAT 1 190 (32) m_b1s001i221 222
+
+  contig_score_       1867 ACGTACGTACGTACGTACGT 1886
+                              i    v     -    
+  TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 39.22
+CpG sites = 27, Kimura (unadjusted) = 39.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8910 5.00 0.29 8.39 contig_score_3 1989 2135 (5865) case_syn#LTR/Gypsy 1 147 (24) m_b1s001i222 223
+
+  contig_score_       1989 ACGTACGTACGTACGTACGT 2008
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.19
+CpG sites = 20, Kimura (unadjusted) = 6.59
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+440 3.94 3.74 2.78 contig_score_3 2480 2857 (5143) CASE_SYN#DNA/hAT 1 378 (6) m_b1s001i223 224
+
+  contig_score_       2480 ACGTACGTACGTACGTACGT 2499
+                              i    v     -    
+  CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.21
+CpG sites = 3, Kimura (unadjusted) = 5.61
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8489 0.00 7.73 5.10 contig_score_3 2776 3525 (4475) C GENE_SYN#nonTE (6) 750 1 m_b1s001i224 225
+
+  contig_score_       2776 ACGTACGTACGTACGTACGT 2795
+                              i    v     -    
+C GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.53
+CpG sites = 12, Kimura (unadjusted) = 0.93
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5449 1.84 11.55 8.94 contig_score_3 3526 4192 (3808) C NOCLASS_SYN (11) 667 1 m_b1s001i225 226
+
+  contig_score_       3526 ACGTACGTACGTACGTACGT 3545
+                              i    v     -    
+C NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.78
+CpG sites = 12, Kimura (unadjusted) = 3.18
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6787 12.50 8.57 3.85 contig_score_3 4382 4865 (3135) C UNK2_SYN#Unknown (0) 484 1 m_b1s001i226 227
+
+  contig_score_       4382 ACGTACGTACGTACGTACGT 4401
+                              i    v     -    
+C UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.85
+CpG sites = 27, Kimura (unadjusted) = 15.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4790 3.24 2.09 3.17 contig_score_3 4828 5677 (2323) C TELO_SYN#telomeric (24) 850 1 m_b1s001i227 228
+
+  contig_score_       4828 ACGTACGTACGTACGTACGT 4847
+                              i    v     -    
+C TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.21
+CpG sites = 5, Kimura (unadjusted) = 4.61
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8722 3.24 2.09 3.17 contig_score_3 4828 5677 (2323) C UNK1_SYN#Unknown (33) 850 1 m_b1s001i228 229
+
+  contig_score_       4828 ACGTACGTACGTACGTACGT 4847
+                              i    v     -    
+C UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.21
+CpG sites = 3, Kimura (unadjusted) = 4.61
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+496 10.00 11.77 8.52 contig_score_3 5889 6020 (1980) C ERV1_SYN#LTR/ERV1 (49) 132 1 m_b1s001i229 230
+
+  contig_score_       5889 ACGTACGTACGTACGTACGT 5908
+                              i    v     -    
+C ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.61
+CpG sites = 11, Kimura (unadjusted) = 13.01
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8707 17.09 7.72 4.03 contig_score_3 5975 6037 (1963) C DNA_ONLY_SYN#DNA (37) 63 1 m_b1s001i230 231
+
+  contig_score_       5975 ACGTACGTACGTACGTACGT 5994
+                              i    v     -    
+C DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 18.60
+CpG sites = 4, Kimura (unadjusted) = 19.00
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6929 35.33 4.67 6.08 contig_score_3 6001 6880 (1120) CEN_SYN#Satellite/centromeric 1 880 (12) m_b1s001i231 232
+
+  contig_score_       6001 ACGTACGTACGTACGTACGT 6020
+                              i    v     -    
+  CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.50
+CpG sites = 5, Kimura (unadjusted) = 45.90
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4736 4.62 2.15 2.39 contig_score_3 6806 7053 (947) C CASE_SYN#DNA/hAT (28) 248 1 m_b1s001i232 233
+
+  contig_score_       6806 ACGTACGTACGTACGTACGT 6825
+                              i    v     -    
+C CASE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 5.89
+CpG sites = 12, Kimura (unadjusted) = 6.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8999 10.00 5.70 1.50 contig_score_3 7125 7368 (632) L1_SYN#LINE/L1 1 244 (47) m_b1s001i233 234
+
+  contig_score_       7125 ACGTACGTACGTACGTACGT 7144
+                              i    v     -    
+  L1_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.62
+CpG sites = 5, Kimura (unadjusted) = 12.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7359 10.00 6.40 2.57 contig_score_3 7319 7488 (512) DNA_ONLY_SYN#DNA 1 170 (8) m_b1s001i234 235
+
+  contig_score_       7319 ACGTACGTACGTACGTACGT 7338
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.00
+CpG sites = 23, Kimura (unadjusted) = 11.40
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6197 1.83 9.84 7.71 contig_score_3 7351 8000 (0) C ERV1_SYN#LTR/ERV1 (41) 650 1 m_b1s001i235 236
+
+  contig_score_       7351 ACGTACGTACGTACGTACGT 7370
+                              i    v     -    
+C ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.01
+CpG sites = 30, Kimura (unadjusted) = 2.41
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4057 1.83 9.84 7.71 contig_score_3 7351 8000 (0) C (TTAGGG)n#Simple_repeat (36) 650 1 m_b1s001i236 237
+
+  contig_score_       7351 ACGTACGTACGTACGTACGT 7370
+                              i    v     -    
+C (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5170 5.00 2.99 0.21 seq4 59 917 (4083) C CR1_SYN#LINE/CR1 (49) 859 1 m_b1s001i237 238
+
+  seq4                  59 ACGTACGTACGTACGTACGT 78
+                              i    v     -    
+C CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.09
+CpG sites = 17, Kimura (unadjusted) = 6.49
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3689 12.50 11.88 0.39 seq4 324 886 (4114) + UNK1_SYN#Unknown 1 563 (24) m_b1s001i238 239
+
+  seq4                 324 ACGTACGTACGTACGTACGT 343
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.32
+CpG sites = 18, Kimura (unadjusted) = 14.72
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5122 8.88 9.17 5.71 seq4 1162 1233 (3767) C HELI_SYN#RC/Helitron (30) 72 1 m_b1s001i239 240
+
+  seq4                1162 ACGTACGTACGTACGTACGT 1181
+                              i    v     -    
+C HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 10.78
+CpG sites = 23, Kimura (unadjusted) = 11.18
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6653 0.00 0.53 1.67 seq4 1528 2032 (2968) C HAT1_SYN#DNA/hAT (18) 505 1 m_b1s001i240 241
+
+  seq4                1528 ACGTACGTACGTACGTACGT 1547
+                              i    v     -    
+C HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.81
+CpG sites = 15, Kimura (unadjusted) = 1.21
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1844 10.00 9.49 0.66 seq4 2035 2428 (2572) C TWICE_SYN#LINE/L1 (48) 394 1 m_b1s001i241 242
+
+  seq4                2035 ACGTACGTACGTACGTACGT 2054
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.68
+CpG sites = 5, Kimura (unadjusted) = 12.08
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2166 12.50 11.34 5.70 seq4 2521 2714 (2286) DNA_ONLY_SYN#DNA 1 194 (8) m_b1s001i242 243
+
+  seq4                2521 ACGTACGTACGTACGTACGT 2540
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 16.80
+CpG sites = 13, Kimura (unadjusted) = 17.20
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5485 0.00 1.81 7.45 seq4 2715 3485 (1515) GYPSY_SYN#LTR/Gypsy 1 771 (40) m_b1s001i243 244
+
+  seq4                2715 ACGTACGTACGTACGTACGT 2734
+                              i    v     -    
+  GYPSY_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.76
+CpG sites = 7, Kimura (unadjusted) = 1.16
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6698 1.40 10.87 0.44 seq4 3551 3831 (1169) C TELO_SYN#telomeric (0) 281 1 m_b1s001i244 245
+
+  seq4                3551 ACGTACGTACGTACGTACGT 3570
+                              i    v     -    
+C TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.97
+CpG sites = 2, Kimura (unadjusted) = 2.37
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6040 12.50 0.47 3.32 seq4 3861 3925 (1075) tRNA_SYN#tRNA 1 65 (32) m_b1s001i245 246
+
+  seq4                3861 ACGTACGTACGTACGTACGT 3880
+                              i    v     -    
+  tRNA_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.80
+CpG sites = 29, Kimura (unadjusted) = 16.20
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1797 37.27 0.37 5.39 seq4 3902 4492 (508) C DNA_ONLY_SYN#DNA (22) 591 1 m_b1s001i246 247
+
+  seq4                3902 ACGTACGTACGTACGTACGT 3921
+                              i    v     -    
+C DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 38.21
+CpG sites = 9, Kimura (unadjusted) = 38.61
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+276 12.50 4.81 6.67 seq4 3906 4375 (625) CR1_SYN#LINE/CR1 1 470 (21) m_b1s001i247 248
+
+  seq4                3906 ACGTACGTACGTACGTACGT 3925
+                              i    v     -    
+  CR1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.15
+CpG sites = 20, Kimura (unadjusted) = 15.55
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+372 12.50 10.44 7.03 seq4 4161 4860 (140) UNK2_SYN#Unknown 1 700 (22) m_b1s001i248 249
+
+  seq4                4161 ACGTACGTACGTACGTACGT 4180
+                              i    v     -    
+  UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 14.89
+CpG sites = 25, Kimura (unadjusted) = 15.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6939 4.98 9.96 1.37 seq1 182 879 (59121) C TWICE_SYN#DNA/hAT (45) 698 1 m_b1s001i249 250
+
+  seq1                 182 ACGTACGTACGTACGTACGT 201
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.55
+CpG sites = 9, Kimura (unadjusted) = 6.95
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1571 0.00 6.83 4.47 seq1 456 1116 (58884) C MIR_SYN#SINE/MIR (34) 661 1 m_b1s001i250 251
+
+  seq1                 456 ACGTACGTACGTACGTACGT 475
+                              i    v     -    
+C MIR_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.03
+CpG sites = 19, Kimura (unadjusted) = 0.43
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1652 5.00 3.34 7.91 seq1 1099 1297 (58703) C UNK2_SYN#Unknown (2) 199 1 m_b1s001i251 252
+
+  seq1                1099 ACGTACGTACGTACGTACGT 1118
+                              i    v     -    
+C UNK2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.57
+CpG sites = 14, Kimura (unadjusted) = 6.97
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7063 0.00 9.82 0.49 seq1 1357 1753 (58247) TELO_SYN#telomeric 1 397 (2) m_b1s001i252 253
+
+  seq1                1357 ACGTACGTACGTACGTACGT 1376
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.22
+CpG sites = 12, Kimura (unadjusted) = 0.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8492 2.72 8.38 5.05 seq1 1973 2712 (57288) + case_syn#LTR/Gypsy 1 740 (42) m_b1s001i253 254
+
+  seq1                1973 ACGTACGTACGTACGTACGT 1992
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.01
+CpG sites = 14, Kimura (unadjusted) = 4.41
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3382 10.00 0.18 6.74 seq1 2653 3387 (56613) C NOCLASS_SYN (4) 735 1 m_b1s001i254 255
+
+  seq1                2653 ACGTACGTACGTACGTACGT 2672
+                              i    v     -    
+C NOCLASS_SYN            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.14
+CpG sites = 16, Kimura (unadjusted) = 11.54
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1108 10.00 0.18 6.74 seq1 2653 3387 (56613) C A-rich#Low_complexity (10) 735 1 m_b1s001i255 256
+
+  seq1                2653 ACGTACGTACGTACGTACGT 2672
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2499 4.18 3.07 8.81 seq1 3565 4381 (55619) C DOT_SYN#DNA.hAT (35) 817 1 m_b1s001i256 257
+
+  seq1                3565 ACGTACGTACGTACGTACGT 3584
+                              i    v     -    
+C DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.30
+CpG sites = 16, Kimura (unadjusted) = 4.70
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6189 26.57 9.85 8.60 seq1 4355 4615 (55385) (TTAGGG)n#Simple_repeat 1 261 (31) m_b1s001i257 258
+
+  seq1                4355 ACGTACGTACGTACGTACGT 4374
+                              i    v     -    
+  (TTAGGG)n              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8561 0.00 2.11 1.27 seq1 4616 4701 (55299) + case_syn#LTR/Gypsy 1 86 (9) m_b1s001i258 259
+
+  seq1                4616 ACGTACGTACGTACGTACGT 4635
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.65
+CpG sites = 12, Kimura (unadjusted) = 1.05
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5059 0.00 0.36 6.86 seq1 5020 5652 (54348) L1_SYN_5end#LINE/L1 1 633 (36) m_b1s001i259 260
+
+  seq1                5020 ACGTACGTACGTACGTACGT 5039
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.13
+CpG sites = 20, Kimura (unadjusted) = 0.53
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3248 0.95 4.87 3.59 seq1 5419 5866 (54134) U6_SYN#snRNA 1 448 (21) m_b1s001i260 261
+
+  seq1                5419 ACGTACGTACGTACGTACGT 5438
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.89
+CpG sites = 24, Kimura (unadjusted) = 2.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8474 0.00 6.61 3.12 seq1 5774 5942 (54058) + TELO_SYN#telomeric 1 169 (21) m_b1s001i261 262
+
+  seq1                5774 ACGTACGTACGTACGTACGT 5793
+                              i    v     -    
+  TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.11
+CpG sites = 18, Kimura (unadjusted) = 0.51
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4459 0.00 0.57 3.23 seq1 5917 6248 (53752) UNK1_SYN#Unknown 1 332 (47) m_b1s001i262 263
+
+  seq1                5917 ACGTACGTACGTACGTACGT 5936
+                              i    v     -    
+  UNK1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.63
+CpG sites = 26, Kimura (unadjusted) = 1.03
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2366 10.00 5.01 5.77 seq1 6019 6621 (53379) C A-rich#Low_complexity (41) 603 1 m_b1s001i263 264
+
+  seq1                6019 ACGTACGTACGTACGTACGT 6038
+                              i    v     -    
+C A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1716 10.00 4.85 1.33 seq1 6525 7078 (52922) C TC1_SYN#DNA/TcMar-Tc1 (41) 554 1 m_b1s001i264 265
+
+  seq1                6525 ACGTACGTACGTACGTACGT 6544
+                              i    v     -    
+C TC1_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 12.99
+CpG sites = 0, Kimura (unadjusted) = 13.39
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8101 22.92 1.95 5.11 seq1 6843 7642 (52358) + ERV1_SYN#LTR/ERV1 1 800 (5) m_b1s001i265 266
+
+  seq1                6843 ACGTACGTACGTACGTACGT 6862
+                              i    v     -    
+  ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 26.49
+CpG sites = 21, Kimura (unadjusted) = 26.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+703 12.50 1.19 7.68 seq1 7858 8689 (51311) U6_SYN#snRNA 1 832 (49) m_b1s001i266 267
+
+  seq1                7858 ACGTACGTACGTACGTACGT 7877
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.78
+CpG sites = 29, Kimura (unadjusted) = 14.18
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6969 24.46 1.95 3.99 seq1 7965 8464 (51536) C U6_SYN#snRNA (0) 500 1 m_b1s001i267 268
+
+  seq1                7965 ACGTACGTACGTACGTACGT 7984
+                              i    v     -    
+C U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 25.10
+CpG sites = 1, Kimura (unadjusted) = 25.50
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5991 46.30 5.58 4.05 seq1 8822 9438 (50562) C HAT1_SYN#DNA/hAT (6) 617 1 m_b1s001i268 269
+
+  seq1                8822 ACGTACGTACGTACGTACGT 8841
+                              i    v     -    
+C HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 51.71
+CpG sites = 17, Kimura (unadjusted) = 52.11
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+858 0.92 8.29 5.61 seq1 9430 9510 (50490) C DNA_ONLY_SYN#DNA (45) 81 1 m_b1s001i269 270
+
+  seq1                9430 ACGTACGTACGTACGTACGT 9449
+                              i    v     -    
+C DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.36
+CpG sites = 2, Kimura (unadjusted) = 1.76
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8443 5.00 4.32 4.90 seq1 9511 9571 (50429) + case_syn#LTR/Gypsy 1 61 (36) m_b1s001i270 271
+
+  seq1                9511 ACGTACGTACGTACGTACGT 9530
+                              i    v     -    
+  case_syn               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 7.22
+CpG sites = 7, Kimura (unadjusted) = 7.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7332 5.00 4.32 4.90 seq1 9511 9571 (50429) + DNA_ONLY_SYN#DNA 1 61 (0) m_b1s001i271 272
+
+  seq1                9511 ACGTACGTACGTACGTACGT 9530
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 7.22
+CpG sites = 9, Kimura (unadjusted) = 7.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6734 10.00 9.00 8.73 seq1 9540 10224 (49776) + VEC_SYN#ARTEFACT 1 685 (16) m_b1s001i272 273
+
+  seq1                9540 ACGTACGTACGTACGTACGT 9559
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 10.51
+CpG sites = 27, Kimura (unadjusted) = 10.91
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+643 10.00 9.00 8.73 seq1 9540 10224 (49776) + DNA_ONLY_SYN#DNA 1 685 (36) m_b1s001i273 274
+
+  seq1                9540 ACGTACGTACGTACGTACGT 9559
+                              i    v     -    
+  DNA_ONLY_SYN           1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 10.51
+CpG sites = 13, Kimura (unadjusted) = 10.91
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4576 0.00 10.04 0.06 seq1 10426 11237 (48763) SAT_SYN#Satellite 1 812 (17) m_b1s001i274 275
+
+  seq1               10426 ACGTACGTACGTACGTACGT 10445
+                              i    v     -    
+  SAT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.62
+CpG sites = 2, Kimura (unadjusted) = 1.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7796 39.05 7.21 4.75 seq1 11611 12127 (47873) C TELO_SYN#telomeric (12) 517 1 m_b1s001i275 276
+
+  seq1               11611 ACGTACGTACGTACGTACGT 11630
+                              i    v     -    
+C TELO_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 49.61
+CpG sites = 22, Kimura (unadjusted) = 50.01
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7052 41.98 4.55 0.05 seq1 12304 12850 (47150) VEC_SYN#ARTEFACT 1 547 (30) m_b1s001i276 277
+
+  seq1               12304 ACGTACGTACGTACGTACGT 12323
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 45.55
+CpG sites = 11, Kimura (unadjusted) = 45.95
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6003 0.30 4.16 6.71 seq1 12716 12875 (47125) VEC_SYN#ARTEFACT 1 160 (7) m_b1s001i277 278
+
+  seq1               12716 ACGTACGTACGTACGTACGT 12735
+                              i    v     -    
+  VEC_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.22
+CpG sites = 0, Kimura (unadjusted) = 1.62
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7335 21.43 3.66 3.33 seq1 13077 13630 (46370) L2_SYN#LINE/L2 1 554 (0) m_b1s001i278 279
+
+  seq1               13077 ACGTACGTACGTACGTACGT 13096
+                              i    v     -    
+  L2_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 22.72
+CpG sites = 19, Kimura (unadjusted) = 23.12
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+6495 0.00 1.46 4.76 seq1 13939 14825 (45175) + HELI_SYN#RC/Helitron 1 887 (20) m_b1s001i279 280
+
+  seq1               13939 ACGTACGTACGTACGTACGT 13958
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.70
+CpG sites = 26, Kimura (unadjusted) = 1.10
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+463 0.00 1.46 4.76 seq1 13939 14825 (45175) + HELI_SYN#RC/Helitron 1 887 (24) m_b1s001i280 281
+
+  seq1               13939 ACGTACGTACGTACGTACGT 13958
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.70
+CpG sites = 29, Kimura (unadjusted) = 1.10
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+401 0.00 8.37 1.92 seq1 15139 15439 (44561) C ERV1_SYN#LTR/ERV1 (10) 301 1 m_b1s001i281 282
+
+  seq1               15139 ACGTACGTACGTACGTACGT 15158
+                              i    v     -    
+C ERV1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.89
+CpG sites = 0, Kimura (unadjusted) = 1.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7321 0.00 8.37 1.92 seq1 15139 15439 (44561) C TWICE_SYN#LINE/L1 (7) 301 1 m_b1s001i282 283
+
+  seq1               15139 ACGTACGTACGTACGTACGT 15158
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.89
+CpG sites = 28, Kimura (unadjusted) = 1.29
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3060 17.90 5.74 8.84 seq1 15440 15795 (44205) C CEN_SYN#Satellite/centromeric (32) 356 1 m_b1s001i283 284
+
+  seq1               15440 ACGTACGTACGTACGTACGT 15459
+                              i    v     -    
+C CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 21.87
+CpG sites = 30, Kimura (unadjusted) = 22.27
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2017 10.00 0.93 2.87 seq1 15635 15846 (44154) + HAT2_SYN#DNA/hAT-Charlie 1 212 (42) m_b1s001i284 285
+
+  seq1               15635 ACGTACGTACGTACGTACGT 15654
+                              i    v     -    
+  HAT2_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 13.49
+CpG sites = 0, Kimura (unadjusted) = 13.89
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2792 35.66 5.77 5.92 seq1 15774 16515 (43485) C CEN_SYN#Satellite/centromeric (19) 742 1 m_b1s001i285 286
+
+  seq1               15774 ACGTACGTACGTACGTACGT 15793
+                              i    v     -    
+C CEN_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 36.70
+CpG sites = 5, Kimura (unadjusted) = 37.10
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+790 5.00 9.01 3.07 seq1 16800 17454 (42546) C DOT_SYN#DNA.hAT (22) 655 1 m_b1s001i286 287
+
+  seq1               16800 ACGTACGTACGTACGTACGT 16819
+                              i    v     -    
+C DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 7.01
+CpG sites = 9, Kimura (unadjusted) = 7.41
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+8340 5.00 5.51 8.78 seq1 17828 18635 (41365) GENE_SYN#nonTE 1 808 (12) m_b1s001i287 288
+
+  seq1               17828 ACGTACGTACGTACGTACGT 17847
+                              i    v     -    
+  GENE_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 6.18
+CpG sites = 6, Kimura (unadjusted) = 6.58
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+5548 10.00 2.26 1.01 seq1 18981 19188 (40812) A-rich#Low_complexity 1 208 (45) m_b1s001i288 289
+
+  seq1               18981 ACGTACGTACGTACGTACGT 19000
+                              i    v     -    
+  A-rich                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+501 1.24 4.19 3.77 seq1 19316 20122 (39878) U6_SYN#snRNA 1 807 (34) m_b1s001i289 290
+
+  seq1               19316 ACGTACGTACGTACGTACGT 19335
+                              i    v     -    
+  U6_SYN                 1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 1.61
+CpG sites = 15, Kimura (unadjusted) = 2.01
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+213 10.00 7.96 6.71 seq1 19832 20330 (39670) L1_SYN_5end#LINE/L1 1 499 (20) m_b1s001i290 291
+
+  seq1               19832 ACGTACGTACGTACGTACGT 19851
+                              i    v     -    
+  L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.44
+CpG sites = 23, Kimura (unadjusted) = 11.84
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7409 12.50 6.55 4.63 seq1 20394 20472 (39528) C L1_SYN_5end#LINE/L1 (25) 79 1 m_b1s001i291 292
+
+  seq1               20394 ACGTACGTACGTACGTACGT 20413
+                              i    v     -    
+C L1_SYN_5end            1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 15.85
+CpG sites = 2, Kimura (unadjusted) = 16.25
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2206 3.30 3.51 1.99 seq1 20442 21328 (38672) HELI_SYN#RC/Helitron 1 887 (7) m_b1s001i292 293
+
+  seq1               20442 ACGTACGTACGTACGTACGT 20461
+                              i    v     -    
+  HELI_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 4.23
+CpG sites = 16, Kimura (unadjusted) = 4.63
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+2741 0.00 11.13 4.90 seq1 20663 21138 (38862) C tRNA_SYN#tRNA (7) 476 1 m_b1s001i293 294
+
+  seq1               20663 ACGTACGTACGTACGTACGT 20682
+                              i    v     -    
+C tRNA_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.62
+CpG sites = 12, Kimura (unadjusted) = 1.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4427 0.00 11.13 4.90 seq1 20663 21138 (38862) C tRNA_SYN#tRNA (12) 476 1 m_b1s001i294 295
+
+  seq1               20663 ACGTACGTACGTACGTACGT 20682
+                              i    v     -    
+C tRNA_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.62
+CpG sites = 16, Kimura (unadjusted) = 1.02
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+3207 0.00 6.02 5.95 seq1 20729 21080 (38920) C TWICE_SYN#DNA/hAT (47) 352 1 m_b1s001i295 296
+
+  seq1               20729 ACGTACGTACGTACGTACGT 20748
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.42
+CpG sites = 10, Kimura (unadjusted) = 0.82
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+1937 0.00 6.02 5.95 seq1 20729 21080 (38920) C TWICE_SYN#DNA/hAT (45) 352 1 m_b1s001i296 297
+
+  seq1               20729 ACGTACGTACGTACGTACGT 20748
+                              i    v     -    
+C TWICE_SYN              1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 0.42
+CpG sites = 28, Kimura (unadjusted) = 0.82
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+7495 10.00 11.74 5.97 seq1 21463 22273 (37727) + ALU_SYN#SINE/Alu 1 811 (34) m_b1s001i297 298
+
+  seq1               21463 ACGTACGTACGTACGTACGT 21482
+                              i    v     -    
+  ALU_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 11.47
+CpG sites = 18, Kimura (unadjusted) = 11.87
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+292 2.00 4.93 0.50 seq1 22550 22983 (37017) HAT1_SYN#DNA/hAT 1 434 (24) m_b1s001i298 299
+
+  seq1               22550 ACGTACGTACGTACGTACGT 22569
+                              i    v     -    
+  HAT1_SYN               1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.04
+CpG sites = 5, Kimura (unadjusted) = 2.44
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+
+4388 1.86 0.94 1.93 seq1 23309 23953 (36047) C DOT_SYN#DNA.hAT (46) 645 1 m_b1s001i299 300
+
+  seq1               23309 ACGTACGTACGTACGTACGT 23328
+                              i    v     -    
+C DOT_SYN                1 ACGTACATACGTCCGTA-GT 19
+
+Matrix = 20p43g.matrix
+Kimura (with divCpGMod) = 2.95
+CpG sites = 10, Kimura (unadjusted) = 3.35
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.02 (4 / 199), avg. gap size = 1.25 (5 / 4)
+

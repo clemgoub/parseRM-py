@@ -1,0 +1,55 @@
+#This file gives some summary info about the masking, total, by class and by family
+#(all repeats are detailed in the file ./synth.fa.out.parseRM.all-repeats.tab)
+#Overlap or double corresponds to DNA fragments that are masked by several elements.
+#These amounts need to be subtracted in order to get more accurate TE amount.
+#If a .align file was parsed, these amounts will be much higher than for the associated .out
+#Note that overlaps may not be parsed correctly if names are not formatted consistently (Rname#Rclass/Rfam)
+
+#TOTAL:
+#nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+103000	123009	119.426213592233	45931
+
+#BY CLASS
+#class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+Simple_repeat	6330	6.14563106796117	1980
+ARTEFACT	1905	1.8495145631068	768
+hAT	2328	2.26019417475728	446
+snRNA	4627	4.49223300970874	1602
+tRNA	6292	6.10873786407767	1747
+Satellite	5546	5.38446601941748	2094
+telomeric	2942	2.85631067961165	891
+rRNA	3263	3.16796116504854	941
+Low_complexity	4643	4.50776699029126	1954
+DNA	30060	29.1844660194175	8356
+SINE	9157	8.89029126213592	3227
+LINE	14004	13.5961165048544	3191
+LTR	7197	6.9873786407767	2487
+Unknown	19007	18.4533980582524	5694
+nonTE	3817	3.70582524271845	429
+RC	1891	1.83592233009709	494
+
+#BY FAMILY
+#family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+DNA	6594	6.40194174757282	1066
+L1	10561	10.2533980582524	2640
+ERV1	2761	2.68058252427184	1225
+Low_complexity	4643	4.50776699029126	1954
+CR1	2364	2.29514563106796	343
+Unknown	19007	18.4533980582524	5694
+nonTE	3817	3.70582524271845	429
+ARTEFACT	1905	1.8495145631068	768
+Gypsy	4436	4.30679611650485	1262
+hAT-Charlie	2364	2.29514563106796	132
+MIR	4796	4.65631067961165	1650
+hAT	19412	18.8466019417476	6426
+tRNA	6292	6.10873786407767	1747
+telomeric	2942	2.85631067961165	891
+TcMar-Tc1	4018	3.90097087378641	1178
+Simple_repeat	6330	6.14563106796117	1980
+snRNA	4627	4.49223300970874	1602
+L2	1079	1.04757281553398	208
+Helitron	1891	1.83592233009709	494
+Alu	4361	4.23398058252427	1577
+centromeric	3484	3.38252427184466	1115
+rRNA	3263	3.16796116504854	941
+Satellite	2062	2.00194174757282	979

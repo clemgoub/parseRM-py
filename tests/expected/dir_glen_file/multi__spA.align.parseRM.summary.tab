@@ -1,0 +1,55 @@
+#This file gives some summary info about the masking, total, by class and by family
+#(all repeats are detailed in the file multi/spA.align.parseRM.all-repeats.tab)
+#Overlap or double corresponds to DNA fragments that are masked by several elements.
+#These amounts need to be subtracted in order to get more accurate TE amount.
+#If a .align file was parsed, these amounts will be much higher than for the associated .out
+#Note that overlaps may not be parsed correctly if names are not formatted consistently (Rname#Rclass/Rfam)
+
+#TOTAL:
+#nt_total_in_genome	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+103000	103748	100.726213592233	38258
+
+#BY CLASS
+#class	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+Low_complexity	3402	3.30291262135922	1444
+nonTE	3215	3.12135922330097	967
+rRNA	3227	3.13300970873786	391
+RC	6963	6.76019417475728	2163
+DNA	17116	16.6174757281553	4131
+SINE	7545	7.3252427184466	1491
+LINE	15592	15.1378640776699	5458
+telomeric	4926	4.78252427184466	2866
+Unknown	9825	9.53883495145631	2848
+Simple_repeat	4427	4.29805825242718	1028
+tRNA	1558	1.5126213592233	526
+Satellite	6919	6.71747572815534	1751
+ARTEFACT	3083	2.99320388349515	1211
+hAT	4147	4.02621359223301	638
+snRNA	5403	5.24563106796117	1603
+LTR	6400	6.21359223300971	2832
+
+#BY FAMILY
+#family	nt_masked-minus-double	%_masked	FYI:nt_masked_double
+snRNA	5403	5.24563106796117	1603
+ERV1	2575	2.5	1409
+centromeric	5152	5.00194174757282	1181
+hAT-Charlie	1067	1.03592233009709	277
+Gypsy	3825	3.71359223300971	1423
+L2	3509	3.40679611650485	779
+hAT	13233	12.847572815534	3234
+TcMar-Tc1	1017	0.987378640776699	455
+telomeric	4926	4.78252427184466	2866
+L1	9353	9.08058252427185	3087
+tRNA	1558	1.5126213592233	526
+rRNA	3227	3.13300970873786	391
+Helitron	6963	6.76019417475728	2163
+DNA	5946	5.77281553398058	803
+ARTEFACT	3083	2.99320388349515	1211
+Satellite	1767	1.71553398058252	570
+CR1	2730	2.6504854368932	1592
+Simple_repeat	4427	4.29805825242718	1028
+Unknown	9825	9.53883495145631	2848
+MIR	4367	4.23980582524272	972
+Alu	3178	3.08543689320388	519
+nonTE	3215	3.12135922330097	967
+Low_complexity	3402	3.30291262135922	1444
